@@ -11,7 +11,15 @@ bp = Blueprint("dashboard", __name__, url_prefix="/api")
 
 @bp.get("/health")
 def health():
-    get_db().command("ping")
+    from flask import current_app
+
+    from ..extensions import _describe
+
+    try:
+        get_db().command("ping")
+    except Exception as exc:
+        return jsonify({"status": "error", "database": _describe(exc), "models": nlp_models.model_status()}), 503
+    current_app.extensions.pop("mongo_error", None)
     return jsonify({"status": "ok", "database": "connected", "models": nlp_models.model_status()})
 
 
