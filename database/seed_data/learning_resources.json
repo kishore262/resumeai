@@ -1,0 +1,2009 @@
+[
+ {
+  "skill": "Python",
+  "weeks": 3,
+  "topics": [
+   "Syntax, data types and control flow",
+   "Functions, modules and packages",
+   "File handling and exceptions",
+   "Virtual environments and pip"
+  ],
+  "resources": [
+   {
+    "title": "The Python Tutorial",
+    "provider": "Python.org",
+    "url": "https://docs.python.org/3/tutorial/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Python",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/python",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Scientific Computing with Python",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Write a CLI expense tracker that stores data in CSV/JSON."
+ },
+ {
+  "skill": "Java",
+  "weeks": 4,
+  "topics": [
+   "Syntax, classes and objects",
+   "Collections framework",
+   "Exceptions and generics",
+   "Streams and lambdas"
+  ],
+  "resources": [
+   {
+    "title": "Learn Java",
+    "provider": "Oracle Dev.java",
+    "url": "https://dev.java/learn/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Java Tutorial",
+    "provider": "W3Schools",
+    "url": "https://www.w3schools.com/java/",
+    "type": "Tutorial",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a library management console app with collections."
+ },
+ {
+  "skill": "OOP",
+  "weeks": 2,
+  "topics": [
+   "Classes, objects and encapsulation",
+   "Inheritance and polymorphism",
+   "Abstraction and interfaces",
+   "SOLID principles"
+  ],
+  "resources": [
+   {
+    "title": "Object-Oriented Programming in Python",
+    "provider": "Real Python",
+    "url": "https://realpython.com/python3-object-oriented-programming/",
+    "type": "Tutorial",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Classes and Objects",
+    "provider": "Oracle Dev.java",
+    "url": "https://dev.java/learn/classes-objects/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Model a parking-lot system with classes and interfaces."
+ },
+ {
+  "skill": "Data Structures",
+  "weeks": 6,
+  "topics": [
+   "Arrays, strings and hashing",
+   "Linked lists, stacks, queues",
+   "Trees and graphs",
+   "Sorting, searching, dynamic programming"
+  ],
+  "resources": [
+   {
+    "title": "Data Structures and Algorithms",
+    "provider": "GeeksforGeeks",
+    "url": "https://www.geeksforgeeks.org/learn-data-structures-and-algorithms-dsa-tutorial/",
+    "type": "Tutorial",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "LeetCode Problem Set",
+    "provider": "LeetCode",
+    "url": "https://leetcode.com/problemset/",
+    "type": "Practice",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Solve 100 categorised problems on LeetCode and document patterns."
+ },
+ {
+  "skill": "Django",
+  "weeks": 3,
+  "topics": [
+   "Models, views and templates",
+   "Django ORM and migrations",
+   "Authentication",
+   "Django REST Framework"
+  ],
+  "resources": [
+   {
+    "title": "Django Documentation - Getting started",
+    "provider": "Django",
+    "url": "https://docs.djangoproject.com/en/stable/intro/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Django REST framework",
+    "provider": "encode",
+    "url": "https://www.django-rest-framework.org/tutorial/quickstart/",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a blog with user accounts and a REST API."
+ },
+ {
+  "skill": "Flask",
+  "weeks": 2,
+  "topics": [
+   "Routing and request handling",
+   "Blueprints and app factory",
+   "Flask with databases",
+   "Building REST APIs"
+  ],
+  "resources": [
+   {
+    "title": "Flask Tutorial",
+    "provider": "Pallets",
+    "url": "https://flask.palletsprojects.com/en/stable/tutorial/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a REST API for a to-do app with JWT auth."
+ },
+ {
+  "skill": "FastAPI",
+  "weeks": 2,
+  "topics": [
+   "Path and query parameters",
+   "Pydantic models",
+   "Dependency injection",
+   "Async endpoints"
+  ],
+  "resources": [
+   {
+    "title": "FastAPI Tutorial - User Guide",
+    "provider": "FastAPI",
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Serve a machine learning model behind a FastAPI endpoint."
+ },
+ {
+  "skill": "REST APIs",
+  "weeks": 2,
+  "topics": [
+   "HTTP methods and status codes",
+   "Resource design and versioning",
+   "Authentication",
+   "API documentation with OpenAPI"
+  ],
+  "resources": [
+   {
+    "title": "REST API Tutorial",
+    "provider": "restfulapi.net",
+    "url": "https://restfulapi.net/",
+    "type": "Tutorial",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Postman Learning Center",
+    "provider": "Postman",
+    "url": "https://learning.postman.com/docs/introduction/overview/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Design and document a REST API for a student portal."
+ },
+ {
+  "skill": "SQL",
+  "weeks": 3,
+  "topics": [
+   "SELECT, WHERE, ORDER BY",
+   "Joins and subqueries",
+   "GROUP BY and aggregates",
+   "Window functions"
+  ],
+  "resources": [
+   {
+    "title": "Intro to SQL",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/intro-to-sql",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "SQLBolt interactive lessons",
+    "provider": "SQLBolt",
+    "url": "https://sqlbolt.com/",
+    "type": "Practice",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "SQL Tutorial",
+    "provider": "W3Schools",
+    "url": "https://www.w3schools.com/sql/",
+    "type": "Tutorial",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Analyse a sales dataset with 20 SQL queries of increasing complexity."
+ },
+ {
+  "skill": "Git",
+  "weeks": 1,
+  "topics": [
+   "Commits, branches and merges",
+   "Remote repositories",
+   "Pull requests",
+   "Resolving conflicts"
+  ],
+  "resources": [
+   {
+    "title": "Pro Git book",
+    "provider": "git-scm.com",
+    "url": "https://git-scm.com/book/en/v2",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Learn Git Branching",
+    "provider": "learngitbranching.js.org",
+    "url": "https://learngitbranching.js.org/",
+    "type": "Practice",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Contribute a pull request to an open-source project."
+ },
+ {
+  "skill": "GitHub",
+  "weeks": 1,
+  "topics": [
+   "Repositories and README",
+   "Issues and pull requests",
+   "GitHub Actions basics"
+  ],
+  "resources": [
+   {
+    "title": "GitHub Skills",
+    "provider": "GitHub",
+    "url": "https://skills.github.com/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Publish all your projects with clear READMEs."
+ },
+ {
+  "skill": "Unit Testing",
+  "weeks": 2,
+  "topics": [
+   "Test structure and assertions",
+   "Mocking",
+   "Test coverage",
+   "Test-driven development"
+  ],
+  "resources": [
+   {
+    "title": "pytest documentation",
+    "provider": "pytest",
+    "url": "https://docs.pytest.org/en/stable/getting-started.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "JUnit 5 User Guide",
+    "provider": "JUnit",
+    "url": "https://junit.org/junit5/docs/current/user-guide/",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   },
+   {
+    "title": "Jest - Getting Started",
+    "provider": "Jest",
+    "url": "https://jestjs.io/docs/getting-started",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Add tests with 80% coverage to one of your projects."
+ },
+ {
+  "skill": "PostgreSQL",
+  "weeks": 2,
+  "topics": [
+   "Installation and psql",
+   "Schemas, indexes and constraints",
+   "Transactions",
+   "JSONB"
+  ],
+  "resources": [
+   {
+    "title": "PostgreSQL Tutorial",
+    "provider": "PostgreSQL",
+    "url": "https://www.postgresql.org/docs/current/tutorial.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Migrate a project database to PostgreSQL with proper indexes."
+ },
+ {
+  "skill": "Docker",
+  "weeks": 2,
+  "topics": [
+   "Images and containers",
+   "Dockerfile",
+   "Docker Compose",
+   "Volumes and networking"
+  ],
+  "resources": [
+   {
+    "title": "Docker Get Started",
+    "provider": "Docker",
+    "url": "https://docs.docker.com/get-started/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Containerise a full-stack app with Docker Compose."
+ },
+ {
+  "skill": "Linux",
+  "weeks": 2,
+  "topics": [
+   "File system and permissions",
+   "Shell commands",
+   "Processes and services",
+   "SSH"
+  ],
+  "resources": [
+   {
+    "title": "Linux Journey",
+    "provider": "linuxjourney.com",
+    "url": "https://linuxjourney.com/",
+    "type": "Tutorial",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "The Linux Command Line",
+    "provider": "William Shotts",
+    "url": "https://linuxcommand.org/tlcl.php",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Deploy an app on a Linux VM using only the terminal."
+ },
+ {
+  "skill": "Spring Boot",
+  "weeks": 4,
+  "topics": [
+   "Spring core and dependency injection",
+   "Spring MVC REST controllers",
+   "Spring Data JPA",
+   "Spring Security"
+  ],
+  "resources": [
+   {
+    "title": "Spring Boot Guides",
+    "provider": "Spring",
+    "url": "https://spring.io/guides",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Building a RESTful Web Service",
+    "provider": "Spring",
+    "url": "https://spring.io/guides/gs/rest-service",
+    "type": "Tutorial",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build an employee management REST API with Spring Boot and MySQL."
+ },
+ {
+  "skill": "Hibernate",
+  "weeks": 2,
+  "topics": [
+   "Entity mapping",
+   "Relationships",
+   "JPQL",
+   "Lazy vs eager loading"
+  ],
+  "resources": [
+   {
+    "title": "Accessing Data with JPA",
+    "provider": "Spring",
+    "url": "https://spring.io/guides/gs/accessing-data-jpa",
+    "type": "Tutorial",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Hibernate ORM documentation",
+    "provider": "Hibernate",
+    "url": "https://hibernate.org/orm/documentation/",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Model a one-to-many relationship in an e-commerce schema."
+ },
+ {
+  "skill": "MySQL",
+  "weeks": 2,
+  "topics": [
+   "Installation and Workbench",
+   "DDL and DML",
+   "Indexes",
+   "Stored procedures"
+  ],
+  "resources": [
+   {
+    "title": "MySQL Tutorial",
+    "provider": "MySQL",
+    "url": "https://dev.mysql.com/doc/refman/8.0/en/tutorial.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Design a normalised college database in MySQL."
+ },
+ {
+  "skill": "Maven",
+  "weeks": 1,
+  "topics": [
+   "POM and dependencies",
+   "Lifecycle and plugins",
+   "Multi-module builds"
+  ],
+  "resources": [
+   {
+    "title": "Maven in 5 Minutes",
+    "provider": "Apache Maven",
+    "url": "https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Convert a Java project to a Maven build."
+ },
+ {
+  "skill": "Microservices",
+  "weeks": 3,
+  "topics": [
+   "Service decomposition",
+   "API gateway",
+   "Inter-service communication",
+   "Resilience patterns"
+  ],
+  "resources": [
+   {
+    "title": "Microservices patterns",
+    "provider": "microservices.io",
+    "url": "https://microservices.io/patterns/",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Split a monolith into two services communicating over REST."
+ },
+ {
+  "skill": "Servlets & JSP",
+  "weeks": 2,
+  "topics": [
+   "Servlet lifecycle",
+   "JSP and JSTL",
+   "JDBC"
+  ],
+  "resources": [
+   {
+    "title": "Jakarta EE Tutorial",
+    "provider": "Jakarta EE",
+    "url": "https://jakarta.ee/learn/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a login app with Servlets, JSP and JDBC."
+ },
+ {
+  "skill": "JavaScript",
+  "weeks": 4,
+  "topics": [
+   "Variables, functions and scope",
+   "DOM manipulation",
+   "Promises and async/await",
+   "ES6 modules"
+  ],
+  "resources": [
+   {
+    "title": "JavaScript Guide",
+    "provider": "MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "JavaScript Algorithms and Data Structures",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "The Modern JavaScript Tutorial",
+    "provider": "javascript.info",
+    "url": "https://javascript.info/",
+    "type": "Tutorial",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a weather app that calls a public API."
+ },
+ {
+  "skill": "HTML",
+  "weeks": 1,
+  "topics": [
+   "Semantic elements",
+   "Forms",
+   "Accessibility basics"
+  ],
+  "resources": [
+   {
+    "title": "HTML basics",
+    "provider": "MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn/HTML",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Responsive Web Design",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a semantic personal portfolio page."
+ },
+ {
+  "skill": "CSS",
+  "weeks": 2,
+  "topics": [
+   "Box model and selectors",
+   "Flexbox",
+   "CSS Grid",
+   "Media queries"
+  ],
+  "resources": [
+   {
+    "title": "CSS: Styling the Web",
+    "provider": "MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Flexbox Froggy",
+    "provider": "Codepip",
+    "url": "https://flexboxfroggy.com/",
+    "type": "Practice",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Recreate a landing page layout with Flexbox and Grid."
+ },
+ {
+  "skill": "React",
+  "weeks": 4,
+  "topics": [
+   "Components and JSX",
+   "State and props",
+   "Hooks (useState, useEffect)",
+   "Routing and data fetching"
+  ],
+  "resources": [
+   {
+    "title": "Learn React",
+    "provider": "react.dev",
+    "url": "https://react.dev/learn",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Front End Development Libraries",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn/front-end-development-libraries/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a task manager SPA with React Router and an API."
+ },
+ {
+  "skill": "Node.js",
+  "weeks": 3,
+  "topics": [
+   "Modules and npm",
+   "Event loop and async I/O",
+   "File system and streams",
+   "Building HTTP servers"
+  ],
+  "resources": [
+   {
+    "title": "Node.js Learn",
+    "provider": "Node.js",
+    "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Back End Development and APIs",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn/back-end-development-and-apis/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a URL shortener service in Node.js."
+ },
+ {
+  "skill": "Express.js",
+  "weeks": 2,
+  "topics": [
+   "Routing",
+   "Middleware",
+   "Error handling",
+   "Connecting to MongoDB"
+  ],
+  "resources": [
+   {
+    "title": "Express Getting Started",
+    "provider": "Express",
+    "url": "https://expressjs.com/en/starter/installing.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Create a REST API with Express and MongoDB."
+ },
+ {
+  "skill": "MongoDB",
+  "weeks": 2,
+  "topics": [
+   "Documents and collections",
+   "CRUD operations",
+   "Indexes",
+   "Aggregation pipeline"
+  ],
+  "resources": [
+   {
+    "title": "MongoDB University",
+    "provider": "MongoDB",
+    "url": "https://learn.mongodb.com/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "MongoDB Manual - CRUD",
+    "provider": "MongoDB",
+    "url": "https://www.mongodb.com/docs/manual/crud/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build analytics queries using the aggregation pipeline."
+ },
+ {
+  "skill": "TypeScript",
+  "weeks": 2,
+  "topics": [
+   "Types and interfaces",
+   "Generics",
+   "Type narrowing",
+   "TypeScript with React"
+  ],
+  "resources": [
+   {
+    "title": "TypeScript Handbook",
+    "provider": "TypeScript",
+    "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Convert a React project to TypeScript."
+ },
+ {
+  "skill": "AWS",
+  "weeks": 4,
+  "topics": [
+   "IAM, EC2 and S3",
+   "RDS and Lambda",
+   "VPC basics",
+   "Deploying web apps"
+  ],
+  "resources": [
+   {
+    "title": "AWS Skill Builder",
+    "provider": "Amazon Web Services",
+    "url": "https://skillbuilder.aws/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "AWS Getting Started",
+    "provider": "Amazon Web Services",
+    "url": "https://aws.amazon.com/getting-started/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Deploy a full-stack app on AWS (EC2 + S3 + RDS)."
+ },
+ {
+  "skill": "JWT Authentication",
+  "weeks": 1,
+  "topics": [
+   "Sessions vs tokens",
+   "JWT structure",
+   "Refresh tokens",
+   "Password hashing"
+  ],
+  "resources": [
+   {
+    "title": "Introduction to JSON Web Tokens",
+    "provider": "jwt.io",
+    "url": "https://jwt.io/introduction",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Authentication Cheat Sheet",
+    "provider": "OWASP",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Add secure login with hashed passwords and JWT to an API."
+ },
+ {
+  "skill": "Responsive Design",
+  "weeks": 1,
+  "topics": [
+   "Fluid layouts",
+   "Media queries",
+   "Mobile-first design"
+  ],
+  "resources": [
+   {
+    "title": "Responsive design",
+    "provider": "MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Make a multi-page site work from 320px to 1440px."
+ },
+ {
+  "skill": "Redux",
+  "weeks": 2,
+  "topics": [
+   "Store, actions and reducers",
+   "Redux Toolkit",
+   "Async thunks"
+  ],
+  "resources": [
+   {
+    "title": "Redux Essentials",
+    "provider": "Redux",
+    "url": "https://redux.js.org/tutorials/essentials/part-1-overview-concepts",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Add global cart state to a shopping app with Redux Toolkit."
+ },
+ {
+  "skill": "Tailwind CSS",
+  "weeks": 1,
+  "topics": [
+   "Utility-first CSS",
+   "Responsive variants",
+   "Customising the theme"
+  ],
+  "resources": [
+   {
+    "title": "Tailwind CSS Docs",
+    "provider": "Tailwind Labs",
+    "url": "https://tailwindcss.com/docs/installation",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Rebuild a dashboard UI with Tailwind."
+ },
+ {
+  "skill": "Bootstrap",
+  "weeks": 1,
+  "topics": [
+   "Grid system",
+   "Components",
+   "Utilities"
+  ],
+  "resources": [
+   {
+    "title": "Bootstrap Docs",
+    "provider": "Bootstrap",
+    "url": "https://getbootstrap.com/docs/5.3/getting-started/introduction/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a responsive admin template with Bootstrap."
+ },
+ {
+  "skill": "Figma",
+  "weeks": 1,
+  "topics": [
+   "Frames and auto layout",
+   "Components",
+   "Prototyping"
+  ],
+  "resources": [
+   {
+    "title": "Figma Learn",
+    "provider": "Figma",
+    "url": "https://help.figma.com/hc/en-us/categories/360002051613",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Design and prototype a mobile app screen flow."
+ },
+ {
+  "skill": "Web Accessibility",
+  "weeks": 1,
+  "topics": [
+   "WCAG principles",
+   "ARIA",
+   "Keyboard navigation"
+  ],
+  "resources": [
+   {
+    "title": "Accessibility",
+    "provider": "MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn/Accessibility",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Web Accessibility Tutorials",
+    "provider": "W3C WAI",
+    "url": "https://www.w3.org/WAI/tutorials/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Audit and fix accessibility issues on your portfolio."
+ },
+ {
+  "skill": "Next.js",
+  "weeks": 2,
+  "topics": [
+   "App router",
+   "Server components",
+   "Data fetching",
+   "Deployment"
+  ],
+  "resources": [
+   {
+    "title": "Learn Next.js",
+    "provider": "Vercel",
+    "url": "https://nextjs.org/learn",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a blog with Next.js and deploy it."
+ },
+ {
+  "skill": "Database Design",
+  "weeks": 2,
+  "topics": [
+   "ER modelling",
+   "Normalisation",
+   "Keys and constraints",
+   "Indexing strategy"
+  ],
+  "resources": [
+   {
+    "title": "Database Design",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/news/database-design-course/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Design the schema for a hospital management system."
+ },
+ {
+  "skill": "Redis",
+  "weeks": 1,
+  "topics": [
+   "Data types",
+   "Caching patterns",
+   "Pub/Sub"
+  ],
+  "resources": [
+   {
+    "title": "Redis University / Docs",
+    "provider": "Redis",
+    "url": "https://redis.io/learn",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Add a Redis cache to a slow API endpoint."
+ },
+ {
+  "skill": "System Design",
+  "weeks": 4,
+  "topics": [
+   "Scalability and load balancing",
+   "Caching and CDNs",
+   "Databases and sharding",
+   "Message queues"
+  ],
+  "resources": [
+   {
+    "title": "System Design Primer",
+    "provider": "GitHub (donnemartin)",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Write a design document for a URL shortener at scale."
+ },
+ {
+  "skill": "Excel",
+  "weeks": 2,
+  "topics": [
+   "Formulas and functions",
+   "Pivot tables",
+   "VLOOKUP/XLOOKUP",
+   "Charts"
+  ],
+  "resources": [
+   {
+    "title": "Excel training",
+    "provider": "Microsoft",
+    "url": "https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a sales performance workbook with pivot tables."
+ },
+ {
+  "skill": "Data Analysis",
+  "weeks": 3,
+  "topics": [
+   "Asking the right questions",
+   "Exploratory data analysis",
+   "Summarising findings"
+  ],
+  "resources": [
+   {
+    "title": "Data Analysis with Python",
+    "provider": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn/data-analysis-with-python/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Pandas",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/pandas",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Complete an EDA notebook on a public Kaggle dataset."
+ },
+ {
+  "skill": "Data Visualization",
+  "weeks": 2,
+  "topics": [
+   "Choosing the right chart",
+   "Matplotlib and Seaborn",
+   "Dashboard design"
+  ],
+  "resources": [
+   {
+    "title": "Data Visualization",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/data-visualization",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Publish a visual story of a dataset with 6 charts."
+ },
+ {
+  "skill": "Pandas",
+  "weeks": 2,
+  "topics": [
+   "Series and DataFrames",
+   "Indexing and filtering",
+   "GroupBy",
+   "Merging and reshaping"
+  ],
+  "resources": [
+   {
+    "title": "Pandas",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/pandas",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "pandas Getting started",
+    "provider": "pandas",
+    "url": "https://pandas.pydata.org/docs/getting_started/index.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Clean and analyse a messy CSV dataset with pandas."
+ },
+ {
+  "skill": "Power BI",
+  "weeks": 3,
+  "topics": [
+   "Power Query",
+   "Data modelling",
+   "DAX measures",
+   "Report design"
+  ],
+  "resources": [
+   {
+    "title": "Power BI learning paths",
+    "provider": "Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build an interactive sales dashboard in Power BI."
+ },
+ {
+  "skill": "Tableau",
+  "weeks": 2,
+  "topics": [
+   "Connecting data",
+   "Calculated fields",
+   "Dashboards and stories"
+  ],
+  "resources": [
+   {
+    "title": "Tableau Free Training Videos",
+    "provider": "Tableau",
+    "url": "https://www.tableau.com/learn/training",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Publish a dashboard on Tableau Public."
+ },
+ {
+  "skill": "Statistics",
+  "weeks": 4,
+  "topics": [
+   "Descriptive statistics",
+   "Probability distributions",
+   "Hypothesis testing",
+   "Regression"
+  ],
+  "resources": [
+   {
+    "title": "Statistics and Probability",
+    "provider": "Khan Academy",
+    "url": "https://www.khanacademy.org/math/statistics-probability",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Think Stats",
+    "provider": "Green Tea Press",
+    "url": "https://greenteapress.com/wp/think-stats-2e/",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Run and report a hypothesis test on a real dataset."
+ },
+ {
+  "skill": "Data Cleaning",
+  "weeks": 1,
+  "topics": [
+   "Missing values",
+   "Outliers",
+   "Data types and parsing",
+   "Deduplication"
+  ],
+  "resources": [
+   {
+    "title": "Data Cleaning",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/data-cleaning",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Clean a raw scraped dataset and document each step."
+ },
+ {
+  "skill": "Communication",
+  "weeks": 2,
+  "topics": [
+   "Structuring a presentation",
+   "Writing clear documentation",
+   "Storytelling with data"
+  ],
+  "resources": [
+   {
+    "title": "Technical Writing Courses",
+    "provider": "Google for Developers",
+    "url": "https://developers.google.com/tech-writing",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Present a project to peers and publish a blog post about it."
+ },
+ {
+  "skill": "NumPy",
+  "weeks": 1,
+  "topics": [
+   "Arrays and broadcasting",
+   "Vectorised operations",
+   "Linear algebra"
+  ],
+  "resources": [
+   {
+    "title": "NumPy: the absolute basics",
+    "provider": "NumPy",
+    "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Implement linear regression from scratch in NumPy."
+ },
+ {
+  "skill": "A/B Testing",
+  "weeks": 1,
+  "topics": [
+   "Experiment design",
+   "Statistical significance",
+   "Pitfalls"
+  ],
+  "resources": [
+   {
+    "title": "A/B Testing course",
+    "provider": "Udacity",
+    "url": "https://www.udacity.com/course/ab-testing--ud257",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Analyse a public A/B test dataset."
+ },
+ {
+  "skill": "Machine Learning",
+  "weeks": 6,
+  "topics": [
+   "Supervised vs unsupervised learning",
+   "Regression and classification",
+   "Model evaluation and cross-validation",
+   "Overfitting and regularisation"
+  ],
+  "resources": [
+   {
+    "title": "Intro to Machine Learning",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Machine Learning Specialization",
+    "provider": "Coursera (DeepLearning.AI)",
+    "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+    "type": "Course",
+    "level": "Beginner",
+    "free": false
+   },
+   {
+    "title": "Machine Learning Crash Course",
+    "provider": "Google for Developers",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build and evaluate a house-price prediction model."
+ },
+ {
+  "skill": "Scikit-learn",
+  "weeks": 2,
+  "topics": [
+   "Estimators and pipelines",
+   "Preprocessing",
+   "Model selection",
+   "Metrics"
+  ],
+  "resources": [
+   {
+    "title": "scikit-learn tutorials",
+    "provider": "scikit-learn",
+    "url": "https://scikit-learn.org/stable/tutorial/index.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   },
+   {
+    "title": "Intermediate Machine Learning",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a full sklearn pipeline with grid search."
+ },
+ {
+  "skill": "Feature Engineering",
+  "weeks": 2,
+  "topics": [
+   "Encoding categoricals",
+   "Scaling",
+   "Feature creation",
+   "Mutual information"
+  ],
+  "resources": [
+   {
+    "title": "Feature Engineering",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/feature-engineering",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Improve a baseline Kaggle model through feature engineering."
+ },
+ {
+  "skill": "Deep Learning",
+  "weeks": 6,
+  "topics": [
+   "Neural network fundamentals",
+   "Backpropagation",
+   "CNNs and RNNs",
+   "Training best practices"
+  ],
+  "resources": [
+   {
+    "title": "Deep Learning Specialization",
+    "provider": "Coursera (DeepLearning.AI)",
+    "url": "https://www.coursera.org/specializations/deep-learning",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": false
+   },
+   {
+    "title": "Practical Deep Learning for Coders",
+    "provider": "fast.ai",
+    "url": "https://course.fast.ai/",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": true
+   },
+   {
+    "title": "Intro to Deep Learning",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Train an image classifier and report accuracy."
+ },
+ {
+  "skill": "Apache Spark",
+  "weeks": 3,
+  "topics": [
+   "RDDs and DataFrames",
+   "Spark SQL",
+   "PySpark transformations"
+  ],
+  "resources": [
+   {
+    "title": "Spark Quick Start",
+    "provider": "Apache Spark",
+    "url": "https://spark.apache.org/docs/latest/quick-start.html",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Process a 1GB+ dataset with PySpark."
+ },
+ {
+  "skill": "Jupyter",
+  "weeks": 1,
+  "topics": [
+   "Notebooks and kernels",
+   "Markdown documentation",
+   "Reproducibility"
+  ],
+  "resources": [
+   {
+    "title": "Project Jupyter Documentation",
+    "provider": "Jupyter",
+    "url": "https://docs.jupyter.org/en/latest/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Publish a well-documented analysis notebook."
+ },
+ {
+  "skill": "XGBoost",
+  "weeks": 1,
+  "topics": [
+   "Gradient boosting concepts",
+   "Hyper-parameter tuning",
+   "Feature importance"
+  ],
+  "resources": [
+   {
+    "title": "XGBoost Tutorials",
+    "provider": "XGBoost",
+    "url": "https://xgboost.readthedocs.io/en/stable/tutorials/index.html",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Beat a random-forest baseline with XGBoost."
+ },
+ {
+  "skill": "Mathematics for ML",
+  "weeks": 4,
+  "topics": [
+   "Linear algebra",
+   "Calculus and gradients",
+   "Probability"
+  ],
+  "resources": [
+   {
+    "title": "Mathematics for Machine Learning",
+    "provider": "Coursera (Imperial College)",
+    "url": "https://www.coursera.org/specializations/mathematics-machine-learning",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": false
+   },
+   {
+    "title": "Essence of Linear Algebra",
+    "provider": "3Blue1Brown",
+    "url": "https://www.3blue1brown.com/topics/linear-algebra",
+    "type": "Tutorial",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Derive and implement gradient descent by hand."
+ },
+ {
+  "skill": "TensorFlow",
+  "weeks": 3,
+  "topics": [
+   "Tensors and Keras API",
+   "Model training",
+   "Saving and serving models"
+  ],
+  "resources": [
+   {
+    "title": "TensorFlow Tutorials",
+    "provider": "TensorFlow",
+    "url": "https://www.tensorflow.org/tutorials",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build and export a Keras model for text classification."
+ },
+ {
+  "skill": "PyTorch",
+  "weeks": 3,
+  "topics": [
+   "Tensors and autograd",
+   "nn.Module",
+   "Training loops",
+   "DataLoaders"
+  ],
+  "resources": [
+   {
+    "title": "Learn the Basics",
+    "provider": "PyTorch",
+    "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Implement and train a CNN on CIFAR-10 in PyTorch."
+ },
+ {
+  "skill": "Model Deployment",
+  "weeks": 2,
+  "topics": [
+   "Serialising models",
+   "Serving with an API",
+   "Monitoring",
+   "MLOps basics"
+  ],
+  "resources": [
+   {
+    "title": "Made With ML - MLOps",
+    "provider": "Made With ML",
+    "url": "https://madewithml.com/",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Deploy a model as an API on a cloud service."
+ },
+ {
+  "skill": "Generative AI",
+  "weeks": 3,
+  "topics": [
+   "How LLMs work",
+   "Prompt engineering",
+   "Retrieval-augmented generation",
+   "Evaluating LLM apps"
+  ],
+  "resources": [
+   {
+    "title": "Generative AI for Everyone",
+    "provider": "Coursera (DeepLearning.AI)",
+    "url": "https://www.coursera.org/learn/generative-ai-for-everyone",
+    "type": "Course",
+    "level": "Beginner",
+    "free": false
+   },
+   {
+    "title": "Short courses",
+    "provider": "DeepLearning.AI",
+    "url": "https://www.deeplearning.ai/short-courses/",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a document Q&A app using retrieval-augmented generation."
+ },
+ {
+  "skill": "Natural Language Processing",
+  "weeks": 4,
+  "topics": [
+   "Text preprocessing",
+   "Text classification",
+   "Named entity recognition",
+   "Sequence models"
+  ],
+  "resources": [
+   {
+    "title": "Hugging Face NLP Course",
+    "provider": "Hugging Face",
+    "url": "https://huggingface.co/learn/nlp-course/chapter1/1",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": true
+   },
+   {
+    "title": "Natural Language Processing Specialization",
+    "provider": "Coursera (DeepLearning.AI)",
+    "url": "https://www.coursera.org/specializations/natural-language-processing",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": false
+   }
+  ],
+  "project_idea": "Build a sentiment classifier for product reviews."
+ },
+ {
+  "skill": "Transformers",
+  "weeks": 3,
+  "topics": [
+   "Attention mechanism",
+   "Pre-trained models and fine-tuning",
+   "Pipelines and tokenizers"
+  ],
+  "resources": [
+   {
+    "title": "Hugging Face NLP Course",
+    "provider": "Hugging Face",
+    "url": "https://huggingface.co/learn/nlp-course/chapter1/1",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": true
+   },
+   {
+    "title": "Sentence Transformers documentation",
+    "provider": "SBERT",
+    "url": "https://www.sbert.net/",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Fine-tune a BERT model for text classification."
+ },
+ {
+  "skill": "Computer Vision",
+  "weeks": 3,
+  "topics": [
+   "Image processing with OpenCV",
+   "CNNs",
+   "Object detection"
+  ],
+  "resources": [
+   {
+    "title": "Computer Vision",
+    "provider": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn/computer-vision",
+    "type": "Course",
+    "level": "Intermediate",
+    "free": true
+   },
+   {
+    "title": "OpenCV Tutorials",
+    "provider": "OpenCV",
+    "url": "https://docs.opencv.org/4.x/d9/df8/tutorial_root.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a face-mask detector with a pre-trained CNN."
+ },
+ {
+  "skill": "Google Cloud",
+  "weeks": 3,
+  "topics": [
+   "Compute and storage",
+   "Vertex AI",
+   "Cloud Run"
+  ],
+  "resources": [
+   {
+    "title": "Google Cloud Skills Boost",
+    "provider": "Google Cloud",
+    "url": "https://www.cloudskillsboost.google/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Deploy a containerised API to Cloud Run."
+ },
+ {
+  "skill": "spaCy",
+  "weeks": 1,
+  "topics": [
+   "Pipelines and tokenisation",
+   "NER and dependency parsing",
+   "Custom components"
+  ],
+  "resources": [
+   {
+    "title": "Advanced NLP with spaCy",
+    "provider": "Explosion",
+    "url": "https://course.spacy.io/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Extract entities from news articles with spaCy."
+ },
+ {
+  "skill": "NLTK",
+  "weeks": 1,
+  "topics": [
+   "Tokenisation and stemming",
+   "POS tagging",
+   "Corpora"
+  ],
+  "resources": [
+   {
+    "title": "NLTK Book",
+    "provider": "NLTK",
+    "url": "https://www.nltk.org/book/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a text preprocessing pipeline with NLTK."
+ },
+ {
+  "skill": "Word Embeddings",
+  "weeks": 1,
+  "topics": [
+   "Bag of words and TF-IDF",
+   "Word2Vec and GloVe",
+   "Sentence embeddings"
+  ],
+  "resources": [
+   {
+    "title": "Word embeddings",
+    "provider": "TensorFlow",
+    "url": "https://www.tensorflow.org/text/guide/word_embeddings",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a semantic search over FAQs using embeddings."
+ },
+ {
+  "skill": "CI/CD",
+  "weeks": 2,
+  "topics": [
+   "Pipelines and stages",
+   "Automated testing",
+   "Deployment strategies"
+  ],
+  "resources": [
+   {
+    "title": "GitHub Actions documentation",
+    "provider": "GitHub",
+    "url": "https://docs.github.com/en/actions",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Add a CI pipeline that tests and deploys your app."
+ },
+ {
+  "skill": "Kubernetes",
+  "weeks": 3,
+  "topics": [
+   "Pods, deployments and services",
+   "ConfigMaps and secrets",
+   "Helm basics"
+  ],
+  "resources": [
+   {
+    "title": "Kubernetes Basics",
+    "provider": "Kubernetes",
+    "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+    "type": "Documentation",
+    "level": "Intermediate",
+    "free": true
+   }
+  ],
+  "project_idea": "Deploy a multi-container app to a local Kubernetes cluster."
+ },
+ {
+  "skill": "Bash",
+  "weeks": 1,
+  "topics": [
+   "Variables and loops",
+   "Pipes and redirection",
+   "Scripting automation"
+  ],
+  "resources": [
+   {
+    "title": "Bash Guide for Beginners",
+    "provider": "TLDP",
+    "url": "https://tldp.org/LDP/Bash-Beginners-Guide/html/",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Automate a backup task with a shell script."
+ },
+ {
+  "skill": "Computer Networks",
+  "weeks": 2,
+  "topics": [
+   "OSI and TCP/IP models",
+   "DNS and HTTP",
+   "Subnetting"
+  ],
+  "resources": [
+   {
+    "title": "Computer Networking",
+    "provider": "Khan Academy",
+    "url": "https://www.khanacademy.org/computing/computers-and-internet",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Trace and explain a full HTTP request lifecycle."
+ },
+ {
+  "skill": "Azure",
+  "weeks": 3,
+  "topics": [
+   "Core Azure services",
+   "App Service",
+   "Azure fundamentals (AZ-900)"
+  ],
+  "resources": [
+   {
+    "title": "Azure Fundamentals",
+    "provider": "Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-cloud-concepts/",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Host a web app on Azure App Service."
+ },
+ {
+  "skill": "Nginx",
+  "weeks": 1,
+  "topics": [
+   "Reverse proxy",
+   "Static file serving",
+   "TLS"
+  ],
+  "resources": [
+   {
+    "title": "NGINX Beginner's Guide",
+    "provider": "NGINX",
+    "url": "https://nginx.org/en/docs/beginners_guide.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Serve a React build behind an Nginx reverse proxy."
+ },
+ {
+  "skill": "Android Development",
+  "weeks": 5,
+  "topics": [
+   "Activities and layouts",
+   "Jetpack Compose",
+   "ViewModel and LiveData",
+   "Networking with Retrofit"
+  ],
+  "resources": [
+   {
+    "title": "Android Basics with Compose",
+    "provider": "Android Developers",
+    "url": "https://developer.android.com/courses/android-basics-compose/course",
+    "type": "Course",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Publish a notes app with Room database."
+ },
+ {
+  "skill": "Kotlin",
+  "weeks": 2,
+  "topics": [
+   "Syntax and null safety",
+   "Collections",
+   "Coroutines"
+  ],
+  "resources": [
+   {
+    "title": "Kotlin Docs - Getting started",
+    "provider": "JetBrains",
+    "url": "https://kotlinlang.org/docs/getting-started.html",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Solve 20 problems in Kotlin and build a small CLI tool."
+ },
+ {
+  "skill": "Flutter",
+  "weeks": 3,
+  "topics": [
+   "Dart basics",
+   "Widgets and layouts",
+   "State management"
+  ],
+  "resources": [
+   {
+    "title": "Flutter Get Started",
+    "provider": "Flutter",
+    "url": "https://docs.flutter.dev/get-started",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a cross-platform expense tracker in Flutter."
+ },
+ {
+  "skill": "React Native",
+  "weeks": 3,
+  "topics": [
+   "Core components",
+   "Navigation",
+   "Native APIs"
+  ],
+  "resources": [
+   {
+    "title": "React Native Docs",
+    "provider": "Meta",
+    "url": "https://reactnative.dev/docs/getting-started",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Build a mobile client for one of your web APIs."
+ },
+ {
+  "skill": "Firebase",
+  "weeks": 1,
+  "topics": [
+   "Authentication",
+   "Firestore",
+   "Hosting"
+  ],
+  "resources": [
+   {
+    "title": "Firebase Documentation",
+    "provider": "Google",
+    "url": "https://firebase.google.com/docs",
+    "type": "Documentation",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Add Firebase auth and Firestore to an app."
+ },
+ {
+  "skill": "SQLite",
+  "weeks": 1,
+  "topics": [
+   "SQLite basics",
+   "Using SQLite from apps"
+  ],
+  "resources": [
+   {
+    "title": "SQLite Tutorial",
+    "provider": "sqlitetutorial.net",
+    "url": "https://www.sqlitetutorial.net/",
+    "type": "Tutorial",
+    "level": "Beginner",
+    "free": true
+   }
+  ],
+  "project_idea": "Persist app data locally with SQLite."
+ }
+]

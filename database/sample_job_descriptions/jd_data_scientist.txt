@@ -1,0 +1,14 @@
+Junior Data Scientist - FinTech Analytics Team
+
+We are looking for a Junior Data Scientist to build predictive models for credit risk.
+Responsibilities:
+- Build, validate and deploy machine learning models using Python and Scikit-learn
+- Perform statistical analysis and hypothesis testing on large datasets
+- Write complex SQL queries and work with Apache Spark for big data processing
+- Create dashboards in Power BI to communicate results to stakeholders
+Requirements:
+- Bachelor's degree in Computer Science, Statistics or related field
+- 0-2 years of experience; internships count
+- Strong knowledge of Pandas, NumPy, Machine Learning, Deep Learning and Statistics
+- Experience with TensorFlow or PyTorch is a plus
+- Excellent communication and teamwork skills

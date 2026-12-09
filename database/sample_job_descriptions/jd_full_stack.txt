@@ -1,0 +1,11 @@
+Full Stack Developer (MERN) - Product Startup
+
+Responsibilities:
+- Develop responsive web applications using React, TypeScript and Next.js
+- Build REST APIs and GraphQL services with Node.js and Express.js
+- Design MongoDB and PostgreSQL schemas
+- Set up CI/CD pipelines and deploy services with Docker on AWS
+Requirements:
+- 1+ years of experience building production web apps
+- Strong JavaScript, HTML, CSS and Git skills
+- Unit testing with Jest; familiarity with Redis caching is a bonus

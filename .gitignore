@@ -1,0 +1,29 @@
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+
+# Python
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Uploaded resumes (user data)
+backend/uploads/
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Vercel
+.vercel/
+.vercel-build/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

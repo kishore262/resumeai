@@ -1,0 +1,9 @@
+Java Backend Engineer
+
+Requirements:
+- B.Tech/MCA in Computer Science
+- Strong Java, OOP and Data Structures fundamentals
+- Experience with Spring Boot, Hibernate, Microservices and REST APIs
+- Working knowledge of MySQL, Docker, Kubernetes and Kafka
+- Exposure to AWS and CI/CD with Jenkins
+- 2+ years of experience preferred

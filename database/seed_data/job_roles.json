@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Python Developer", "category": "Software Development",
+    "description": "Builds back-end services, automation scripts and APIs in Python, writes clean tested code and works with databases and version control.",
+    "required_skills": [
+      {"name": "Python", "importance": "core"}, {"name": "OOP", "importance": "core"}, {"name": "Data Structures", "importance": "core"},
+      {"name": "Django", "importance": "important"}, {"name": "Flask", "importance": "important"}, {"name": "REST APIs", "importance": "important"},
+      {"name": "SQL", "importance": "important"}, {"name": "Git", "importance": "important"}, {"name": "Unit Testing", "importance": "important"},
+      {"name": "PostgreSQL", "importance": "nice"}, {"name": "Docker", "importance": "nice"}, {"name": "Linux", "importance": "nice"}, {"name": "FastAPI", "importance": "nice"}
+    ]
+  },
+  {
+    "title": "Java Developer", "category": "Software Development",
+    "description": "Develops enterprise applications and microservices with Java and Spring Boot, designs relational schemas and writes maintainable object-oriented code.",
+    "required_skills": [
+      {"name": "Java", "importance": "core"}, {"name": "OOP", "importance": "core"}, {"name": "Spring Boot", "importance": "core"}, {"name": "Data Structures", "importance": "core"},
+      {"name": "SQL", "importance": "important"}, {"name": "Hibernate", "importance": "important"}, {"name": "REST APIs", "importance": "important"},
+      {"name": "MySQL", "importance": "important"}, {"name": "Git", "importance": "important"}, {"name": "Maven", "importance": "important"},
+      {"name": "Unit Testing", "importance": "nice"}, {"name": "Microservices", "importance": "nice"}, {"name": "Docker", "importance": "nice"}, {"name": "Servlets & JSP", "importance": "nice"}
+    ]
+  },
+  {
+    "title": "Full Stack Developer", "category": "Web Development",
+    "description": "Builds complete web applications: responsive React front ends, Node.js or Python back ends, REST APIs, databases and deployment.",
+    "required_skills": [
+      {"name": "JavaScript", "importance": "core"}, {"name": "HTML", "importance": "core"}, {"name": "CSS", "importance": "core"}, {"name": "React", "importance": "core"},
+      {"name": "Node.js", "importance": "core"}, {"name": "REST APIs", "importance": "important"}, {"name": "Express.js", "importance": "important"},
+      {"name": "MongoDB", "importance": "important"}, {"name": "SQL", "importance": "important"}, {"name": "Git", "importance": "important"},
+      {"name": "TypeScript", "importance": "nice"}, {"name": "Docker", "importance": "nice"}, {"name": "AWS", "importance": "nice"}, {"name": "JWT Authentication", "importance": "nice"}
+    ]
+  },
+  {
+    "title": "Frontend Developer", "category": "Web Development",
+    "description": "Creates responsive, accessible user interfaces with HTML, CSS, JavaScript and React, translating designs into polished interactive web pages.",
+    "required_skills": [
+      {"name": "HTML", "importance": "core"}, {"name": "CSS", "importance": "core"}, {"name": "JavaScript", "importance": "core"}, {"name": "React", "importance": "core"},
+      {"name": "Responsive Design", "importance": "important"}, {"name": "TypeScript", "importance": "important"}, {"name": "Git", "importance": "important"},
+      {"name": "Redux", "importance": "important"}, {"name": "Tailwind CSS", "importance": "nice"}, {"name": "Bootstrap", "importance": "nice"},
+      {"name": "Figma", "importance": "nice"}, {"name": "Web Accessibility", "importance": "nice"}, {"name": "Next.js", "importance": "nice"}, {"name": "Unit Testing", "importance": "nice"}
+    ]
+  },
+  {
+    "title": "Backend Developer", "category": "Web Development",
+    "description": "Designs and builds server-side APIs, databases, authentication and scalable services that power web and mobile applications.",
+    "required_skills": [
+      {"name": "REST APIs", "importance": "core"}, {"name": "SQL", "importance": "core"}, {"name": "Database Design", "importance": "core"}, {"name": "Data Structures", "importance": "core"},
+      {"name": "Node.js", "importance": "important"}, {"name": "Python", "importance": "important"}, {"name": "Java", "importance": "important"},
+      {"name": "MongoDB", "importance": "important"}, {"name": "JWT Authentication", "importance": "important"}, {"name": "Git", "importance": "important"},
+      {"name": "Docker", "importance": "nice"}, {"name": "Redis", "importance": "nice"}, {"name": "Microservices", "importance": "nice"}, {"name": "System Design", "importance": "nice"}, {"name": "Linux", "importance": "nice"}
+    ]
+  },
+  {
+    "title": "Data Analyst", "category": "Data & Analytics",
+    "description": "Collects, cleans and analyses data with SQL, Excel and Python, and communicates insights through dashboards and reports in Power BI or Tableau.",
+    "required_skills": [
+      {"name": "SQL", "importance": "core"}, {"name": "Excel", "importance": "core"}, {"name": "Data Analysis", "importance": "core"}, {"name": "Data Visualization", "importance": "core"},
+      {"name": "Python", "importance": "important"}, {"name": "Pandas", "importance": "important"}, {"name": "Power BI", "importance": "important"},
+      {"name": "Tableau", "importance": "important"}, {"name": "Statistics", "importance": "important"}, {"name": "Data Cleaning", "importance": "important"},
+      {"name": "Communication", "importance": "nice"}, {"name": "NumPy", "importance": "nice"}, {"name": "A/B Testing", "importance": "nice"}
+    ]
+  },
+  {
+    "title": "Data Scientist", "category": "Data & Analytics",
+    "description": "Applies statistics and machine learning to large datasets to build predictive models, run experiments and turn data into business decisions.",
+    "required_skills": [
+      {"name": "Python", "importance": "core"}, {"name": "Statistics", "importance": "core"}, {"name": "Machine Learning", "importance": "core"}, {"name": "SQL", "importance": "core"},
+      {"name": "Pandas", "importance": "important"}, {"name": "NumPy", "importance": "important"}, {"name": "Scikit-learn", "importance": "important"},
+      {"name": "Data Visualization", "importance": "important"}, {"name": "Feature Engineering", "importance": "important"}, {"name": "Deep Learning", "importance": "important"},
+      {"name": "Power BI", "importance": "nice"}, {"name": "Apache Spark", "importance": "nice"}, {"name": "Jupyter", "importance": "nice"}, {"name": "A/B Testing", "importance": "nice"}, {"name": "XGBoost", "importance": "nice"}
+    ]
+  },
+  {
+    "title": "Machine Learning Engineer", "category": "AI & Machine Learning",
+    "description": "Designs, trains, optimises and deploys machine learning models to production, building reliable ML pipelines and model-serving infrastructure.",
+    "required_skills": [
+      {"name": "Python", "importance": "core"}, {"name": "Machine Learning", "importance": "core"}, {"name": "Deep Learning", "importance": "core"}, {"name": "Mathematics for ML", "importance": "core"},
+      {"name": "Scikit-learn", "importance": "important"}, {"name": "TensorFlow", "importance": "important"}, {"name": "PyTorch", "importance": "important"},
+      {"name": "Model Deployment", "importance": "important"}, {"name": "Data Structures", "importance": "important"}, {"name": "SQL", "importance": "important"},
+      {"name": "Docker", "importance": "nice"}, {"name": "AWS", "importance": "nice"}, {"name": "Git", "importance": "nice"}, {"name": "Feature Engineering", "importance": "nice"}, {"name": "Apache Spark", "importance": "nice"}
+    ]
+  },
+  {
+    "title": "AI Engineer", "category": "AI & Machine Learning",
+    "description": "Builds AI-powered applications using deep learning, large language models and generative AI, integrating models into products through APIs.",
+    "required_skills": [
+      {"name": "Python", "importance": "core"}, {"name": "Machine Learning", "importance": "core"}, {"name": "Deep Learning", "importance": "core"}, {"name": "Generative AI", "importance": "core"},
+      {"name": "PyTorch", "importance": "important"}, {"name": "TensorFlow", "importance": "important"}, {"name": "Natural Language Processing", "importance": "important"},
+      {"name": "Transformers", "importance": "important"}, {"name": "REST APIs", "importance": "important"}, {"name": "Computer Vision", "importance": "important"},
+      {"name": "Model Deployment", "importance": "nice"}, {"name": "Docker", "importance": "nice"}, {"name": "Google Cloud", "importance": "nice"}, {"name": "FastAPI", "importance": "nice"}
+    ]
+  },
+  {
+    "title": "NLP Engineer", "category": "AI & Machine Learning",
+    "description": "Develops natural language processing systems such as text classification, information extraction, chatbots and semantic search using transformers and embeddings.",
+    "required_skills": [
+      {"name": "Python", "importance": "core"}, {"name": "Natural Language Processing", "importance": "core"}, {"name": "Machine Learning", "importance": "core"}, {"name": "Transformers", "importance": "core"},
+      {"name": "spaCy", "importance": "important"}, {"name": "NLTK", "importance": "important"}, {"name": "Word Embeddings", "importance": "important"},
+      {"name": "Deep Learning", "importance": "important"}, {"name": "PyTorch", "importance": "important"}, {"name": "Generative AI", "importance": "important"},
+      {"name": "Scikit-learn", "importance": "nice"}, {"name": "Statistics", "importance": "nice"}, {"name": "REST APIs", "importance": "nice"}, {"name": "Model Deployment", "importance": "nice"}
+    ]
+  },
+  {
+    "title": "DevOps Engineer", "category": "Cloud & Infrastructure",
+    "description": "Automates build, test and deployment pipelines, manages cloud infrastructure and containers, and keeps systems reliable and observable.",
+    "required_skills": [
+      {"name": "Linux", "importance": "core"}, {"name": "Docker", "importance": "core"}, {"name": "CI/CD", "importance": "core"}, {"name": "AWS", "importance": "core"},
+      {"name": "Kubernetes", "importance": "important"}, {"name": "Bash", "importance": "important"}, {"name": "Git", "importance": "important"},
+      {"name": "Python", "importance": "important"}, {"name": "Computer Networks", "importance": "important"},
+      {"name": "Azure", "importance": "nice"}, {"name": "Nginx", "importance": "nice"}, {"name": "Google Cloud", "importance": "nice"}
+    ]
+  },
+  {
+    "title": "Mobile App Developer", "category": "Software Development",
+    "description": "Builds Android and cross-platform mobile applications with Kotlin, Flutter or React Native, integrating REST APIs and cloud back ends.",
+    "required_skills": [
+      {"name": "Android Development", "importance": "core"}, {"name": "Kotlin", "importance": "core"}, {"name": "Java", "importance": "important"},
+      {"name": "Flutter", "importance": "important"}, {"name": "React Native", "importance": "important"}, {"name": "REST APIs", "importance": "important"},
+      {"name": "Firebase", "importance": "important"}, {"name": "Git", "importance": "important"}, {"name": "OOP", "importance": "important"},
+      {"name": "SQLite", "importance": "nice"}, {"name": "Figma", "importance": "nice"}, {"name": "Unit Testing", "importance": "nice"}
+    ]
+  }
+]

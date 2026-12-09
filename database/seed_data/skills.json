@@ -1,0 +1,1101 @@
+[
+ {
+  "name": "Python",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": [
+   "python3",
+   "python 3"
+  ]
+ },
+ {
+  "name": "Java",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": [
+   "core java",
+   "java 8",
+   "java 11",
+   "java 17"
+  ]
+ },
+ {
+  "name": "C",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": [
+   "C language",
+   "C programming"
+  ],
+  "strict": true
+ },
+ {
+  "name": "C++",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": [
+   "cpp"
+  ]
+ },
+ {
+  "name": "C#",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": [
+   "c sharp",
+   "csharp"
+  ]
+ },
+ {
+  "name": "JavaScript",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": [
+   "javascript",
+   "js",
+   "es6",
+   "ecmascript"
+  ]
+ },
+ {
+  "name": "TypeScript",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Go",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": [
+   "golang"
+  ],
+  "strict": true
+ },
+ {
+  "name": "Kotlin",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Swift",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "R",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": [
+   "R programming",
+   "R language"
+  ],
+  "strict": true
+ },
+ {
+  "name": "PHP",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Ruby",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Rust",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Scala",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "MATLAB",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Bash",
+  "category": "Programming Languages",
+  "type": "technical",
+  "aliases": [
+   "shell scripting",
+   "bash scripting",
+   "shell script"
+  ]
+ },
+ {
+  "name": "SQL",
+  "category": "Databases",
+  "type": "technical",
+  "aliases": [
+   "structured query language",
+   "t-sql",
+   "pl/sql",
+   "plsql"
+  ]
+ },
+ {
+  "name": "HTML",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": [
+   "html5"
+  ]
+ },
+ {
+  "name": "CSS",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": [
+   "css3"
+  ]
+ },
+ {
+  "name": "React",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": [
+   "react.js",
+   "reactjs",
+   "react js"
+  ]
+ },
+ {
+  "name": "Angular",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": [
+   "angularjs",
+   "angular.js"
+  ]
+ },
+ {
+  "name": "Vue.js",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": [
+   "vue",
+   "vuejs"
+  ]
+ },
+ {
+  "name": "Next.js",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": [
+   "nextjs"
+  ]
+ },
+ {
+  "name": "Redux",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": [
+   "redux toolkit"
+  ]
+ },
+ {
+  "name": "Bootstrap",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Tailwind CSS",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": [
+   "tailwind",
+   "tailwindcss"
+  ]
+ },
+ {
+  "name": "jQuery",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Responsive Design",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": [
+   "responsive web design",
+   "mobile-first"
+  ]
+ },
+ {
+  "name": "Figma",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Web Accessibility",
+  "category": "Web Frontend",
+  "type": "technical",
+  "aliases": [
+   "accessibility",
+   "wcag",
+   "a11y"
+  ]
+ },
+ {
+  "name": "Node.js",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": [
+   "nodejs",
+   "node js"
+  ]
+ },
+ {
+  "name": "Express.js",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": [
+   "express",
+   "expressjs"
+  ]
+ },
+ {
+  "name": "Django",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Flask",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "FastAPI",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Spring Boot",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": [
+   "springboot",
+   "spring"
+  ]
+ },
+ {
+  "name": "Hibernate",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": [
+   "jpa"
+  ]
+ },
+ {
+  "name": "ASP.NET",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": [
+   ".net",
+   "dotnet",
+   ".net core",
+   "asp.net core"
+  ]
+ },
+ {
+  "name": "REST APIs",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": [
+   "rest api",
+   "restful",
+   "restful api",
+   "restful apis"
+  ]
+ },
+ {
+  "name": "GraphQL",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Microservices",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": [
+   "microservice",
+   "micro-services"
+  ]
+ },
+ {
+  "name": "JWT Authentication",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": [
+   "jwt",
+   "oauth",
+   "oauth2",
+   "authentication"
+  ]
+ },
+ {
+  "name": "Maven",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": [
+   "gradle"
+  ]
+ },
+ {
+  "name": "Servlets & JSP",
+  "category": "Web Backend",
+  "type": "technical",
+  "aliases": [
+   "servlets",
+   "servlet",
+   "jsp",
+   "jdbc"
+  ]
+ },
+ {
+  "name": "MySQL",
+  "category": "Databases",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "PostgreSQL",
+  "category": "Databases",
+  "type": "technical",
+  "aliases": [
+   "postgres"
+  ]
+ },
+ {
+  "name": "MongoDB",
+  "category": "Databases",
+  "type": "technical",
+  "aliases": [
+   "mongo",
+   "mongoose"
+  ]
+ },
+ {
+  "name": "Oracle Database",
+  "category": "Databases",
+  "type": "technical",
+  "aliases": [
+   "oracle db",
+   "oracle sql",
+   "oracle 11g",
+   "oracle 19c"
+  ]
+ },
+ {
+  "name": "SQLite",
+  "category": "Databases",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Redis",
+  "category": "Databases",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Firebase",
+  "category": "Databases",
+  "type": "technical",
+  "aliases": [
+   "firestore"
+  ]
+ },
+ {
+  "name": "Database Design",
+  "category": "Databases",
+  "type": "technical",
+  "aliases": [
+   "dbms",
+   "normalization",
+   "er diagram",
+   "data modeling",
+   "data modelling"
+  ]
+ },
+ {
+  "name": "Pandas",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "NumPy",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": [
+   "numpy"
+  ]
+ },
+ {
+  "name": "Matplotlib",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Seaborn",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Statistics",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": [
+   "statistical analysis",
+   "probability",
+   "hypothesis testing",
+   "inferential statistics",
+   "descriptive statistics"
+  ]
+ },
+ {
+  "name": "Data Analysis",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": [
+   "data analytics",
+   "exploratory data analysis",
+   "eda"
+  ]
+ },
+ {
+  "name": "Data Visualization",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": [
+   "data visualisation",
+   "visualization",
+   "dashboards"
+  ]
+ },
+ {
+  "name": "Data Cleaning",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": [
+   "data wrangling",
+   "data preprocessing",
+   "data pre-processing"
+  ]
+ },
+ {
+  "name": "Excel",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": [
+   "ms excel",
+   "microsoft excel",
+   "advanced excel",
+   "pivot tables",
+   "vlookup"
+  ]
+ },
+ {
+  "name": "Power BI",
+  "category": "BI & Visualization",
+  "type": "technical",
+  "aliases": [
+   "powerbi",
+   "power-bi",
+   "dax"
+  ]
+ },
+ {
+  "name": "Tableau",
+  "category": "BI & Visualization",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Big Data",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": [
+   "hadoop",
+   "hdfs",
+   "mapreduce"
+  ]
+ },
+ {
+  "name": "Apache Spark",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": [
+   "spark",
+   "pyspark"
+  ]
+ },
+ {
+  "name": "ETL",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": [
+   "data pipelines",
+   "data pipeline",
+   "airflow"
+  ]
+ },
+ {
+  "name": "Jupyter",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": [
+   "jupyter notebook",
+   "google colab",
+   "colab"
+  ]
+ },
+ {
+  "name": "A/B Testing",
+  "category": "Data Science & Analytics",
+  "type": "technical",
+  "aliases": [
+   "ab testing",
+   "a/b tests"
+  ]
+ },
+ {
+  "name": "Machine Learning",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": [
+   "ml",
+   "machine-learning",
+   "supervised learning",
+   "unsupervised learning"
+  ]
+ },
+ {
+  "name": "Deep Learning",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": [
+   "neural networks",
+   "neural network"
+  ]
+ },
+ {
+  "name": "Scikit-learn",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": [
+   "sklearn",
+   "scikit learn"
+  ]
+ },
+ {
+  "name": "TensorFlow",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": [
+   "tensorflow 2"
+  ]
+ },
+ {
+  "name": "Keras",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "PyTorch",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Computer Vision",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": [
+   "opencv",
+   "image processing",
+   "image classification",
+   "object detection",
+   "cnn",
+   "yolo"
+  ]
+ },
+ {
+  "name": "Feature Engineering",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": [
+   "feature selection"
+  ]
+ },
+ {
+  "name": "Model Deployment",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": [
+   "mlops",
+   "model serving",
+   "ml deployment"
+  ]
+ },
+ {
+  "name": "Generative AI",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": [
+   "genai",
+   "gen ai",
+   "llm",
+   "llms",
+   "large language models",
+   "prompt engineering",
+   "rag",
+   "langchain"
+  ]
+ },
+ {
+  "name": "Reinforcement Learning",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "XGBoost",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": [
+   "lightgbm",
+   "gradient boosting"
+  ]
+ },
+ {
+  "name": "Mathematics for ML",
+  "category": "Machine Learning & AI",
+  "type": "technical",
+  "aliases": [
+   "linear algebra",
+   "calculus",
+   "optimization"
+  ]
+ },
+ {
+  "name": "Natural Language Processing",
+  "category": "NLP",
+  "type": "technical",
+  "aliases": [
+   "nlp",
+   "natural language processing",
+   "text mining",
+   "text classification",
+   "sentiment analysis",
+   "named entity recognition"
+  ]
+ },
+ {
+  "name": "spaCy",
+  "category": "NLP",
+  "type": "technical",
+  "aliases": [
+   "spacy"
+  ]
+ },
+ {
+  "name": "NLTK",
+  "category": "NLP",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Transformers",
+  "category": "NLP",
+  "type": "technical",
+  "aliases": [
+   "hugging face",
+   "huggingface",
+   "bert",
+   "gpt",
+   "sentence transformers",
+   "sentence-transformers"
+  ]
+ },
+ {
+  "name": "Word Embeddings",
+  "category": "NLP",
+  "type": "technical",
+  "aliases": [
+   "word2vec",
+   "glove",
+   "embeddings",
+   "tf-idf",
+   "tfidf"
+  ]
+ },
+ {
+  "name": "Git",
+  "category": "Tools & Version Control",
+  "type": "technical",
+  "aliases": [
+   "version control"
+  ]
+ },
+ {
+  "name": "GitHub",
+  "category": "Tools & Version Control",
+  "type": "technical",
+  "aliases": [
+   "gitlab",
+   "bitbucket"
+  ]
+ },
+ {
+  "name": "Linux",
+  "category": "Tools & Version Control",
+  "type": "technical",
+  "aliases": [
+   "ubuntu",
+   "unix"
+  ]
+ },
+ {
+  "name": "Postman",
+  "category": "Tools & Version Control",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "IDEs",
+  "category": "Tools & Version Control",
+  "type": "technical",
+  "aliases": [
+   "vs code",
+   "vscode",
+   "visual studio code",
+   "intellij",
+   "intellij idea",
+   "eclipse",
+   "pycharm"
+  ]
+ },
+ {
+  "name": "Jira",
+  "category": "Tools & Version Control",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Agile Methodologies",
+  "category": "Tools & Version Control",
+  "type": "technical",
+  "aliases": [
+   "agile",
+   "scrum",
+   "kanban",
+   "sprint planning"
+  ]
+ },
+ {
+  "name": "Webpack",
+  "category": "Tools & Version Control",
+  "type": "technical",
+  "aliases": [
+   "vite",
+   "babel"
+  ]
+ },
+ {
+  "name": "Docker",
+  "category": "Cloud & DevOps",
+  "type": "technical",
+  "aliases": [
+   "containers",
+   "containerization"
+  ]
+ },
+ {
+  "name": "Kubernetes",
+  "category": "Cloud & DevOps",
+  "type": "technical",
+  "aliases": [
+   "k8s"
+  ]
+ },
+ {
+  "name": "AWS",
+  "category": "Cloud & DevOps",
+  "type": "technical",
+  "aliases": [
+   "amazon web services",
+   "ec2",
+   "s3",
+   "aws lambda"
+  ]
+ },
+ {
+  "name": "Azure",
+  "category": "Cloud & DevOps",
+  "type": "technical",
+  "aliases": [
+   "microsoft azure"
+  ]
+ },
+ {
+  "name": "Google Cloud",
+  "category": "Cloud & DevOps",
+  "type": "technical",
+  "aliases": [
+   "gcp",
+   "google cloud platform"
+  ]
+ },
+ {
+  "name": "CI/CD",
+  "category": "Cloud & DevOps",
+  "type": "technical",
+  "aliases": [
+   "ci cd",
+   "jenkins",
+   "github actions",
+   "continuous integration"
+  ]
+ },
+ {
+  "name": "Nginx",
+  "category": "Cloud & DevOps",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Unit Testing",
+  "category": "Testing",
+  "type": "technical",
+  "aliases": [
+   "junit",
+   "pytest",
+   "jest",
+   "unit tests",
+   "testing",
+   "mockito",
+   "tdd"
+  ]
+ },
+ {
+  "name": "Selenium",
+  "category": "Testing",
+  "type": "technical",
+  "aliases": [
+   "test automation",
+   "cypress"
+  ]
+ },
+ {
+  "name": "Android Development",
+  "category": "Mobile",
+  "type": "technical",
+  "aliases": [
+   "android",
+   "android studio"
+  ]
+ },
+ {
+  "name": "Flutter",
+  "category": "Mobile",
+  "type": "technical",
+  "aliases": [
+   "dart"
+  ]
+ },
+ {
+  "name": "React Native",
+  "category": "Mobile",
+  "type": "technical",
+  "aliases": []
+ },
+ {
+  "name": "Data Structures",
+  "category": "CS Fundamentals",
+  "type": "technical",
+  "aliases": [
+   "data structures and algorithms",
+   "dsa",
+   "algorithms"
+  ]
+ },
+ {
+  "name": "OOP",
+  "category": "CS Fundamentals",
+  "type": "technical",
+  "aliases": [
+   "object oriented programming",
+   "object-oriented programming",
+   "oops",
+   "object oriented design"
+  ]
+ },
+ {
+  "name": "Operating Systems",
+  "category": "CS Fundamentals",
+  "type": "technical",
+  "aliases": [
+   "os concepts",
+   "multithreading",
+   "concurrency"
+  ]
+ },
+ {
+  "name": "Computer Networks",
+  "category": "CS Fundamentals",
+  "type": "technical",
+  "aliases": [
+   "networking",
+   "tcp/ip",
+   "http"
+  ]
+ },
+ {
+  "name": "System Design",
+  "category": "CS Fundamentals",
+  "type": "technical",
+  "aliases": [
+   "low level design",
+   "high level design",
+   "design patterns",
+   "scalability"
+  ]
+ },
+ {
+  "name": "Communication",
+  "category": "Soft Skills",
+  "type": "soft",
+  "aliases": [
+   "communication skills",
+   "presentation",
+   "presented",
+   "public speaking",
+   "verbal communication",
+   "written communication"
+  ]
+ },
+ {
+  "name": "Teamwork",
+  "category": "Soft Skills",
+  "type": "soft",
+  "aliases": [
+   "team player",
+   "collaboration",
+   "collaborated",
+   "team work",
+   "cross-functional"
+  ]
+ },
+ {
+  "name": "Leadership",
+  "category": "Soft Skills",
+  "type": "soft",
+  "aliases": [
+   "team lead",
+   "led a team",
+   "team leader",
+   "captain",
+   "president",
+   "coordinator",
+   "head of"
+  ]
+ },
+ {
+  "name": "Problem Solving",
+  "category": "Soft Skills",
+  "type": "soft",
+  "aliases": [
+   "problem-solving",
+   "analytical skills",
+   "leetcode",
+   "codechef",
+   "hackerrank",
+   "competitive programming"
+  ]
+ },
+ {
+  "name": "Time Management",
+  "category": "Soft Skills",
+  "type": "soft",
+  "aliases": [
+   "deadline",
+   "deadlines",
+   "prioritization",
+   "multitasking"
+  ]
+ },
+ {
+  "name": "Critical Thinking",
+  "category": "Soft Skills",
+  "type": "soft",
+  "aliases": [
+   "analytical thinking",
+   "decision making"
+  ]
+ },
+ {
+  "name": "Adaptability",
+  "category": "Soft Skills",
+  "type": "soft",
+  "aliases": [
+   "quick learner",
+   "fast learner",
+   "adaptable"
+  ]
+ },
+ {
+  "name": "Creativity",
+  "category": "Soft Skills",
+  "type": "soft",
+  "aliases": [
+   "creative",
+   "innovative",
+   "innovation"
+  ]
+ },
+ {
+  "name": "Mentoring",
+  "category": "Soft Skills",
+  "type": "soft",
+  "aliases": [
+   "mentor",
+   "mentored",
+   "tutored",
+   "teaching assistant",
+   "conducted workshops"
+  ]
+ },
+ {
+  "name": "Project Management",
+  "category": "Soft Skills",
+  "type": "soft",
+  "aliases": [
+   "project planning",
+   "stakeholder management"
+  ]
+ }
+]
