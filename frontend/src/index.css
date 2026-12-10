@@ -149,3 +149,6 @@ body {
 .auth-divider::before, .auth-divider::after { content: ''; flex: 1; border-top: 1px solid #e5e7eb; }
 .auth-form .lead-text { color: var(--muted); text-align: center; }
 .auth-logo { width: 56px; height: 56px; border-radius: 14px; background: linear-gradient(135deg, #6366f1, #8b5cf6); color: #fff; display: inline-grid; place-items: center; font-size: 1.6rem; box-shadow: 0 6px 16px rgba(99, 102, 241, .3); }
+
+.portal-card { transition: box-shadow .15s, transform .15s; }
+.portal-card:hover { box-shadow: 0 6px 18px rgba(15, 23, 42, .08); transform: translateY(-1px); }

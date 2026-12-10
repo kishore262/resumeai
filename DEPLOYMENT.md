@@ -123,3 +123,23 @@ refreshes work.
 - Frontend: push to GitHub (auto-deploy) or run `npx vercel --prod` again.
 - Backend: upload the changed files to the Space (or `git push`); it rebuilds automatically.
 - New job roles/skills datasets: re-run `seed.py` with `MONGO_URI` pointing to Atlas (it upserts; no data loss).
+
+## Fresher Jobs: live listings (Adzuna API, free, optional)
+
+The **Fresher Jobs** page always shows one-click searches on LinkedIn, Naukri, Indeed, Foundit,
+Glassdoor, Internshala, Unstop, Wellfound and the National Career Service, pre-filled with the
+student's matched roles and fresher filters. No setup is needed for that.
+
+Adding an Adzuna key also shows **live fresher openings inside the app** (senior roles excluded,
+fresher-friendly listings first), each with a skill-match score against the student's resume.
+
+1. Sign up at https://developer.adzuna.com/signup (free) and open **Dashboard → API Access Details**.
+2. Copy the **Application ID** and **Application Key**.
+3. Vercel → Project → **Settings → Environment Variables**, add (Production):
+   - `ADZUNA_APP_ID` = your Application ID
+   - `ADZUNA_APP_KEY` = your Application Key
+   - `ADZUNA_COUNTRY` = `in` (or `gb`, `us`, `ca`, `au`, ...)
+4. Redeploy. For local development put the same three lines in `backend/.env`.
+
+Searches are cached in MongoDB for 6 hours (`JOBS_CACHE_MINUTES`) to stay within the free quota.
+Without the keys, the portal links still work and the live section shows a short notice.

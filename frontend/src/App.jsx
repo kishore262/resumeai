@@ -9,6 +9,7 @@ import AdminStudents from './pages/admin/AdminStudents';
 import Analysis from './pages/Analysis';
 import Dashboard from './pages/Dashboard';
 import JobMatch from './pages/JobMatch';
+import FresherJobs from './pages/FresherJobs';
 import Login from './pages/Login';
 import NotFound from './pages/NotFound';
 import Profile from './pages/Profile';
@@ -52,6 +53,7 @@ export default function App() {
         <Route path="/analysis/:id" element={<Protected role="student"><Analysis /></Protected>} />
         <Route path="/job-match" element={<Protected role="student"><JobMatch /></Protected>} />
         <Route path="/resumes" element={<Protected role="student"><Resumes /></Protected>} />
+        <Route path="/jobs" element={<Protected role="student"><FresherJobs /></Protected>} />
         <Route path="/admin" element={<Protected role="admin"><AdminDashboard /></Protected>} />
         <Route path="/admin/students" element={<Protected role="admin"><AdminStudents /></Protected>} />
         <Route path="/admin/roles" element={<Protected role="admin"><AdminRoles /></Protected>} />

@@ -43,6 +43,7 @@ def _create_indexes(db):
     db.skills.create_index([("name", ASCENDING)], unique=True)
     db.learning_resources.create_index([("skill", ASCENDING)], unique=True)
     db.activity_logs.create_index([("created_at", DESCENDING)])
+    db.job_cache.create_index("expires_at", expireAfterSeconds=0)  # MongoDB deletes expired cached searches
 
 
 def get_db():
