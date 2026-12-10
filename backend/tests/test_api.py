@@ -254,3 +254,65 @@ def test_download_from_gridfs(client, student, uploaded):
     r = client.get(f"/api/resumes/{rid}/download", headers=auth(student))
     assert r.status_code == 200 and r.data.startswith(b"%PDF")
     assert r.mimetype == "application/pdf"
+
+
+# ----------------------------------------------------------------------
+# Live jobs (Adzuna HTTP call is mocked)
+# ----------------------------------------------------------------------
+class _FakeResp:
+    def __init__(self, status, data=None):
+        self.status_code, self._data = status, data or {}
+
+    def json(self):
+        return self._data
+
+
+ADZUNA_SAMPLE = {
+    "count": 2,
+    "results": [
+        {"id": "1", "title": "Junior <b>Data Analyst</b>", "description": "SQL, Python, Pandas and Power BI dashboards.",
+         "company": {"display_name": "Acme Analytics"}, "location": {"display_name": "Bengaluru, Karnataka"},
+         "salary_min": 400000, "salary_max": 600000, "created": "2026-12-01T10:00:00Z", "redirect_url": "https://example.test/job/1"},
+        {"id": "2", "title": "Office Assistant", "description": "Front desk duties.",
+         "company": {"display_name": "Beta Ltd"}, "location": {"display_name": "Pune"}, "redirect_url": "https://example.test/job/2"},
+    ],
+}
+
+
+def test_live_jobs_not_configured(client, student):
+    assert client.get("/api/jobs/config", headers=auth(student)).json["enabled"] is False
+    r = client.get("/api/jobs/live?role=Data Analyst", headers=auth(student))
+    assert r.status_code == 503 and r.json["error"]["code"] == "jobs_not_configured"
+
+
+def test_live_jobs_search_and_cache(client, student, uploaded, monkeypatch):
+    from app.services import live_jobs
+
+    cfg = client.application.config
+    cfg.update(ADZUNA_APP_ID="id", ADZUNA_APP_KEY="key")
+    calls = []
+
+    def fake_get(url, params, timeout):
+        calls.append((url, params))
+        return _FakeResp(200, ADZUNA_SAMPLE)
+
+    monkeypatch.setattr(live_jobs.requests, "get", fake_get)
+    try:
+        r = client.get("/api/jobs/live?role=Data Analyst&location=Bengaluru", headers=auth(student))
+        assert r.status_code == 200, r.json
+        jobs = r.json["jobs"]
+        assert jobs[0]["title"] == "Junior Data Analyst"  # HTML stripped, best match first
+        assert {"SQL", "Python", "Pandas"} <= set(jobs[0]["matching_skills"])
+        assert "Power BI" in jobs[0]["missing_skills"]
+        assert jobs[0]["salary"].startswith("₹400,000")
+        assert jobs[1]["match"] is None  # no detectable skills
+        assert "in/search/1" in calls[0][0] and calls[0][1]["where"] == "Bengaluru"
+        # identical search is served from the MongoDB cache
+        client.get("/api/jobs/live?role=Data Analyst&location=Bengaluru", headers=auth(student))
+        assert len(calls) == 1
+        # Adzuna rejecting the key is reported clearly
+        monkeypatch.setattr(live_jobs.requests, "get", lambda *a, **k: _FakeResp(401))
+        r = client.get("/api/jobs/live?role=Java Developer", headers=auth(student))
+        assert r.status_code == 502 and r.json["error"]["code"] == "jobs_auth"
+    finally:
+        cfg.update(ADZUNA_APP_ID="", ADZUNA_APP_KEY="")
