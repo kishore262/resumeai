@@ -7,7 +7,6 @@ const STUDENT_NAV = [
   { to: '/upload', icon: 'cloud-arrow-up', label: 'Upload Resume' },
   { to: '/analysis', icon: 'cpu', label: 'AI Analysis' },
   { to: '/job-match', icon: 'bullseye', label: 'JD Matching' },
-  { to: '/jobs', icon: 'briefcase', label: 'Live Jobs' },
   { to: '/resumes', icon: 'folder2-open', label: 'My Resumes' },
   { to: '/profile', icon: 'person-circle', label: 'Profile' },
 ];

@@ -37,13 +37,6 @@ class Config:
     # OAuth 2.0 Web client ID from Google Cloud Console. Empty = Google login disabled.
     GOOGLE_CLIENT_ID = os.getenv("GOOGLE_CLIENT_ID", "").strip()
 
-    # --- Live job listings (Adzuna API, https://developer.adzuna.com) -------
-    # Empty = the Live Jobs page shows a "not configured" notice.
-    ADZUNA_APP_ID = os.getenv("ADZUNA_APP_ID", "").strip()
-    ADZUNA_APP_KEY = os.getenv("ADZUNA_APP_KEY", "").strip()
-    ADZUNA_COUNTRY = os.getenv("ADZUNA_COUNTRY", "in").strip().lower()  # in, gb, us, ...
-    JOBS_CACHE_MINUTES = int(os.getenv("JOBS_CACHE_MINUTES", "360"))
-
     # --- NLP ------------------------------------------------------------
     USE_TRANSFORMERS = _bool("USE_TRANSFORMERS", True)
     EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
@@ -55,5 +48,3 @@ class TestConfig(Config):
     MONGO_DB_NAME = os.getenv("MONGO_TEST_DB_NAME", "resume_analyzer_test")
     SECRET_KEY = "test-secret-key-for-pytest-only-0123456789"
     GOOGLE_CLIENT_ID = ""  # tests enable it explicitly with a mocked verifier
-    ADZUNA_APP_ID = ""  # tests enable it with a mocked HTTP call
-    ADZUNA_APP_KEY = ""

@@ -24,8 +24,8 @@ def create_app(config_class=Config):
     nlp_models.configure(app.config["USE_TRANSFORMERS"], app.config["EMBEDDING_MODEL"], app.config["SPACY_MODEL"])
     register_error_handlers(app)
 
-    from .routes import admin, auth, dashboard, jd, jobs, resumes
+    from .routes import admin, auth, dashboard, jd, resumes
 
-    for module in (auth, resumes, jd, jobs, dashboard, admin):
+    for module in (auth, resumes, jd, dashboard, admin):
         app.register_blueprint(module.bp)
     return app
