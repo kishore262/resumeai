@@ -7,8 +7,19 @@ import RoadmapPanel from '../components/analysis/RoadmapPanel';
 import RolesPanel from '../components/analysis/RolesPanel';
 import { ScoreTab } from '../components/analysis/ScorePanels';
 import SkillsPanel from '../components/analysis/SkillsPanel';
+import { CadrePanel, FacultyOverview, PublicationsPanel } from '../components/analysis/FacultyPanels';
 import { EmptyState, ErrorAlert, Loader, PageHeader, fmtDateTime } from '../components/ui';
 import useApi from '../hooks/useApi';
+
+// Faculty (teaching) resumes are evaluated on the academic track and get their own tabs.
+const FACULTY_TABS = [
+  ['overview', 'Faculty Profile', 'person-badge'],
+  ['publications', 'Publications', 'journal-text'],
+  ['eligibility', 'Cadre Eligibility', 'award'],
+  ['roadmap', 'Career Roadmap', 'signpost-split'],
+  ['skills', 'Skills', 'cpu'],
+  ['score', 'Resume Score', 'clipboard-check'],
+];
 
 const TABS = [
   ['overview', 'Resume Details', 'person-lines-fill'],
@@ -87,9 +98,14 @@ export default function Analysis() {
     </div>
   );
 
+  const faculty = analysis.profile_type === 'academic';
+
   return (
     <>
-      <PageHeader title="AI Resume Analysis" subtitle={`${analysis.resume_filename} · analysed ${fmtDateTime(analysis.created_at)}`}>
+      <PageHeader
+        title={faculty ? 'Faculty Resume Analysis' : 'AI Resume Analysis'}
+        subtitle={`${analysis.resume_filename} · ${faculty ? `Faculty profile${analysis.academic.branch ? ` · ${analysis.academic.branch.name}` : ''} · ` : ''}analysed ${fmtDateTime(analysis.created_at)}`}
+      >
         <button className="btn btn-outline-primary" onClick={reanalyze} disabled={busy}>
           {busy ? <span className="spinner-border spinner-border-sm me-1" /> : <i className="bi bi-arrow-repeat me-1" />} Re-analyse
         </button>
@@ -98,7 +114,7 @@ export default function Analysis() {
 
       <div className="card-x mb-3">
         <div className="nav-tabs-x px-2" role="tablist">
-          {TABS.map(([key, label, icon]) => (
+          {(faculty ? FACULTY_TABS : TABS).map(([key, label, icon]) => (
             <button key={key} role="tab" aria-selected={tab === key} className={tab === key ? 'active' : ''} onClick={() => setParams({ tab: key })}>
               <i className={`bi bi-${icon} me-1`} /> {label}
             </button>
@@ -106,17 +122,21 @@ export default function Analysis() {
         </div>
       </div>
 
-      {tab === 'overview' && <OverviewPanel analysis={analysis} />}
+      {faculty && tab === 'overview' && <FacultyOverview analysis={analysis} />}
+      {faculty && tab === 'publications' && <PublicationsPanel academic={analysis.academic} />}
+      {faculty && tab === 'eligibility' && <CadrePanel academic={analysis.academic} />}
+      {faculty && tab === 'roadmap' && <RoadmapPanel plan={analysis.learning_plan} />}
+      {!faculty && tab === 'overview' && <OverviewPanel analysis={analysis} />}
       {tab === 'skills' && <SkillsPanel skills={analysis.skills} />}
-      {tab === 'roles' && <RolesPanel analysis={analysis} onShowGap={showGapFor} />}
-      {tab === 'gap' && (
+      {!faculty && tab === 'roles' && <RolesPanel analysis={analysis} onShowGap={showGapFor} />}
+      {!faculty && tab === 'gap' && (
         <>
           {roleSelector}
           <ErrorAlert message={gapState.error} />
           {gapState.gap && <GapPanel gap={gapState.gap} />}
         </>
       )}
-      {tab === 'roadmap' && (
+      {!faculty && tab === 'roadmap' && (
         <>
           {roleSelector}
           <ErrorAlert message={gapState.error} />

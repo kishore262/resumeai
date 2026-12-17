@@ -229,3 +229,26 @@ Errors always use `{"error": {"code", "message", "fields"?}}`.
 - Scanned/image-only PDFs are rejected (no OCR).
 - Parsing is heuristic: unusual layouts (multi-column templates, missing headings) may reduce accuracy.
 - Learning-resource links point to official documentation and well-known course pages; check that they are still current before relying on them.
+
+## 11. Faculty (teaching) resumes
+
+Resumes of teachers / faculty at engineering colleges (Assistant / Associate Professor, Lecturer, HOD,
+with teaching experience, publications, FDPs ...) are detected automatically and evaluated on an
+**academic track** instead of industry job roles:
+
+| Area | What is extracted |
+|---|---|
+| Branch | CSE, AI&ML/AI&DS, IT, ECE, EEE, EIE, Mechanical, Civil, Chemical, Aeronautical, Biotech, MBA, S&H |
+| Qualifications | Ph.D. (awarded / pursuing), M.Tech/M.E., UGC-NET / SET / GATE |
+| Publications | Journal papers (with SCI/SCIE, Scopus, Web of Science, UGC-CARE indexing and publisher), conference papers, books, patents |
+| Teaching | Years of teaching experience, posts held, subjects taught, research interests |
+| Research & development | Funded projects, Ph.D. scholars guided, FDPs/STTPs, NPTEL, IEEE/ISTE/IETE/... memberships, ORCID/Scholar/Scopus IDs |
+
+The **Cadre Eligibility** tab checks Assistant Professor, Associate Professor and Professor criteria
+(Ph.D., years of experience, journal papers, indexed papers, Ph.D. guidance). Thresholds live in
+`backend/app/data/academic_norms.json`; they follow the structure of AICTE's 2019 faculty
+regulations, so verify them against the latest AICTE/UGC notification and edit as needed. The resume
+score uses academic categories (qualifications 25, publications 30, teaching 15, research 10,
+development 10, profile 10), and the roadmap lists what is needed for the next cadre.
+
+Sample faculty resumes: `database/sample_resumes/lakshmi_rao_ece_faculty.*` and `suresh_kumar_cse_faculty.*`.

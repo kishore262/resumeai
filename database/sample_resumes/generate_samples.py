@@ -82,6 +82,94 @@ RESUMES = {
             ("Certifications", ["Oracle Certified Associate, Java SE 8 Programmer", "Spring Framework Essentials - Udemy"]),
         ],
     },
+    # --- Faculty (teaching) resumes: evaluated on the academic track -------------
+    "lakshmi_rao_ece_faculty": {
+        "name": "Lakshmi Rao",
+        "contact": "lakshmi.rao@faculty.test | +91 90000 11122 | orcid.org/0000-0002-1825-0097",
+        "sections": [
+            ("Career Objective", ["Assistant Professor in Electronics and Communication Engineering seeking to contribute to teaching and research in VLSI and embedded systems."]),
+            ("Education", [
+                "Ph.D. in Electronics and Communication Engineering (Pursuing, thesis submitted)",
+                "Riverbend Technological University, Hyderabad | 2020 - 2025",
+                "M.Tech in VLSI Design",
+                "Riverbend Technological University, Hyderabad | 2016 - 2018 | CGPA 8.4/10",
+                "B.Tech in Electronics and Communication Engineering",
+                "Lakeview College of Engineering, Warangal | 2012 - 2016 | 78%",
+            ]),
+            ("Teaching Experience", [
+                "Assistant Professor, Department of ECE, Sunrise Institute of Technology | Jun 2018 - Present",
+                "• Taught Digital Electronics, VLSI Design, Microprocessors and Embedded Systems to UG students.",
+                "• Coordinated the VLSI lab and guided 12 B.Tech final-year projects.",
+            ]),
+            ("Subjects Taught", ["Digital Electronics, VLSI Design, Microprocessors and Microcontrollers, Embedded Systems, Signals and Systems"]),
+            ("Research Interests", ["Low-power VLSI design, Hardware security, Embedded machine learning"]),
+            ("Journal Publications", [
+                "1. L. Rao, K. Varma, \"Low-power SRAM cell design using FinFET\", International Journal of Electronics, vol. 110, no. 4, pp. 612-628, 2023 (SCIE, Taylor & Francis).",
+                "2. L. Rao, P. Reddy, \"Hardware Trojan detection using side-channel analysis\", Microelectronics Journal, Elsevier, vol. 128, 2022 (Scopus).",
+                "3. L. Rao, \"Approximate multipliers for edge AI accelerators\", Journal of Circuits, Systems and Computers, vol. 31, 2022 (Scopus).",
+                "4. L. Rao, S. Naidu, \"FPGA implementation of AES with reduced area\", International Journal of Engineering Research and Technology, vol. 9, 2020.",
+                "5. L. Rao, \"Survey of low-power design techniques\", Journal of Emerging Technologies and Innovative Research, vol. 7, 2019 (UGC-CARE).",
+            ]),
+            ("Conference Publications", [
+                "1. L. Rao, K. Varma, \"Leakage reduction in 7nm SRAM\", IEEE International Conference on VLSI Design (VLSID), 2023.",
+                "2. L. Rao, \"Lightweight cryptography on RISC-V\", Proceedings of the International Conference on Embedded Systems, Springer, 2021.",
+                "3. L. Rao, \"Clock gating for IoT processors\", National Conference on Recent Trends in Electronics, 2019.",
+            ]),
+            ("Workshops / FDPs Attended", [
+                "AICTE ATAL FDP on VLSI Design and Verification, NIT Warangal, 2023",
+                "FDP on Embedded Systems and IoT, JNTU Hyderabad, 2022",
+                "STTP on Machine Learning for Hardware, IIIT Hyderabad, 2021",
+                "Workshop on Cadence Tools, 2019",
+            ]),
+            ("Certifications", ["NPTEL: VLSI Physical Design (Elite), 2022", "NPTEL: Embedded Systems Design with ARM (Elite + Silver), 2021"]),
+            ("Professional Memberships", ["IEEE Member (No. 98765432)", "ISTE Life Member (LM 123456)"]),
+        ],
+    },
+    "suresh_kumar_cse_faculty": {
+        "name": "Suresh Kumar",
+        "contact": "suresh.kumar@faculty.test | +91 90000 33344 | scholar.google.com/citations?user=Ab12Cd34Ef | orcid.org/0000-0003-1234-567X",
+        "sections": [
+            ("Profile Summary", ["Associate Professor in Computer Science and Engineering with 14 years of teaching and research experience in machine learning and data mining."]),
+            ("Education", [
+                "Ph.D. in Computer Science and Engineering, Riverbend Technological University | 2014 (Awarded)",
+                "M.Tech in Computer Science and Engineering, Riverbend Technological University | 2009 | 81%",
+                "B.Tech in Computer Science and Engineering, Lakeview College of Engineering | 2007",
+            ]),
+            ("Teaching Experience", [
+                "Associate Professor, Department of CSE, Sunrise Institute of Technology | Jul 2017 - Present",
+                "Assistant Professor, Department of CSE, Lakeview College of Engineering | Jun 2010 - Jun 2017",
+            ]),
+            ("Subjects Taught", ["Machine Learning, Data Mining, Design and Analysis of Algorithms, Database Management Systems, Python Programming"]),
+            ("Research Interests", ["Machine learning, Explainable AI, Educational data mining"]),
+            ("Journal Publications", [
+                "1. S. Kumar et al., \"Explainable credit scoring with gradient boosting\", Expert Systems with Applications, Elsevier, vol. 213, 2023 (SCIE).",
+                "2. S. Kumar, \"Predicting student dropout with ensemble learning\", Education and Information Technologies, Springer, 2022 (SCIE, Scopus).",
+                "3. S. Kumar, \"Feature selection for high-dimensional data\", IEEE Access, vol. 9, 2021 (SCIE).",
+                "4. S. Kumar, \"Federated learning for healthcare records\", Journal of Ambient Intelligence and Humanized Computing, Springer, 2021 (Scopus).",
+                "5. S. Kumar, \"Clustering of learner behaviour\", International Journal of Information Technology, Springer, 2020 (Scopus).",
+                "6. S. Kumar, \"Text mining of course feedback\", Journal of King Saud University - Computer and Information Sciences, 2020 (Scopus).",
+                "7. S. Kumar, \"Hybrid recommender systems\", International Journal of Advanced Computer Science and Applications, 2019 (Scopus).",
+                "8. S. Kumar, \"Association rule mining in retail\", International Journal of Computer Applications, vol. 182, 2018.",
+                "9. S. Kumar, \"Decision trees for medical diagnosis\", International Journal of Engineering and Technology, 2017.",
+                "10. S. Kumar, \"A survey of data mining tools\", Journal of Computer Science and Engineering, 2015 (UGC-CARE).",
+                "11. S. Kumar, \"Outlier detection using k-NN\", International Journal of Computer Science Issues, 2013.",
+            ]),
+            ("Conference Publications", [
+                "1. S. Kumar, \"Explainable models for admissions\", IEEE International Conference on Data Mining Workshops, 2022.",
+                "2. S. Kumar, \"Deep learning for MOOC dropout\", Proceedings of the ACM India Joint International Conference on Data Science, 2020.",
+            ]),
+            ("Patents", ["Indian Patent Application 202241012345 A, \"System for adaptive learning path recommendation\", published 2022."]),
+            ("Research Projects", ["AICTE Research Promotion Scheme (RPS), \"Early warning system for student dropout\", Rs. 12 lakhs, 2021-2023 (Principal Investigator)."]),
+            ("Ph.D. Guidance", ["2 Ph.D. scholars awarded, 3 scholars pursuing under my guidance at Riverbend Technological University."]),
+            ("Workshops / FDPs Attended", [
+                "AICTE ATAL FDP on Explainable AI, IIT Madras, 2023",
+                "FDP on Deep Learning, NIT Trichy, 2021",
+                "STTP on Data Science, IIIT Hyderabad, 2019",
+            ]),
+            ("Professional Memberships", ["Senior Member, IEEE", "Life Member, ISTE", "Life Member, CSI"]),
+            ("Administrative Responsibilities", ["NBA accreditation coordinator for CSE (2019-2022)", "Member, Board of Studies, CSE"]),
+        ],
+    },
 }
 
 JOB_DESCRIPTIONS = {

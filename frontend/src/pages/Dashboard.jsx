@@ -34,6 +34,8 @@ export default function Dashboard() {
   };
   const plan = latest.learning_plan;
   const gap = latest.skill_gap;
+  const faculty = latest.profile_type === 'academic';
+  const ac = latest.academic;
 
   return (
     <>
@@ -44,8 +46,17 @@ export default function Dashboard() {
       <div className="row g-3 mb-3">
         <div className="col-6 col-xl-3"><StatCard icon="file-earmark-text" label="Resumes analysed" value={stats.analyses_run} hint={`${stats.resumes_uploaded} uploaded`} /></div>
         <div className="col-6 col-xl-3"><StatCard icon="award" tone="green" label="Latest resume score" value={stats.latest_score} hint={`Best: ${stats.best_score}`} /></div>
-        <div className="col-6 col-xl-3"><StatCard icon="tags" tone="violet" label="Skills detected" value={stats.skills_detected} /></div>
-        <div className="col-6 col-xl-3"><StatCard icon="bullseye" tone="amber" label="Top role match" value={stats.top_match != null ? `${stats.top_match}%` : '-'} hint={latest.recommendations[0]?.title} /></div>
+        {faculty ? (
+          <>
+            <div className="col-6 col-xl-3"><StatCard icon="journal-text" tone="violet" label="Journal papers" value={ac.counts.journals} hint={`${ac.counts.journals_indexed} indexed`} /></div>
+            <div className="col-6 col-xl-3"><StatCard icon="award" tone="amber" label="Eligible cadre" value={ac.roadmap.current_cadre || 'None yet'} hint={ac.branch?.name} /></div>
+          </>
+        ) : (
+          <>
+            <div className="col-6 col-xl-3"><StatCard icon="tags" tone="violet" label="Skills detected" value={stats.skills_detected} /></div>
+            <div className="col-6 col-xl-3"><StatCard icon="bullseye" tone="amber" label="Top role match" value={stats.top_match != null ? `${stats.top_match}%` : '-'} hint={latest.recommendations[0]?.title} /></div>
+          </>
+        )}
       </div>
 
       <div className="row g-3 mb-3">
@@ -56,12 +67,12 @@ export default function Dashboard() {
           </Card>
         </div>
         <div className="col-lg-8">
-          <Card title="Top Recommended Career Roles" icon="briefcase" className="h-100" actions={<Link to={`/analysis/${latest.id}?tab=roles`} className="small">All roles</Link>}>
+          <Card title={faculty ? 'Faculty Cadre Eligibility' : 'Top Recommended Career Roles'} icon="briefcase" className="h-100" actions={<Link to={`/analysis/${latest.id}?tab=${faculty ? 'eligibility' : 'roles'}`} className="small">{faculty ? 'Details' : 'All roles'}</Link>}>
             {latest.recommendations.map((r) => (
               <div key={r.slug} className="mb-3">
                 <ProgressBar label={r.title} value={r.match_percentage} />
                 <div className="small-muted">
-                  {r.matching_skills.length} matching · {r.missing_skills.length} missing
+                  {r.matching_skills.length} {faculty ? 'criteria met' : 'matching'} · {r.missing_skills.length} missing
                   {r.missing_skills.length > 0 && <> · next: {r.missing_skills.slice(0, 3).map((m) => m.name).join(', ')}</>}
                 </div>
               </div>
@@ -82,6 +93,17 @@ export default function Dashboard() {
           </Card>
         </div>
         <div className="col-lg-6">
+          {faculty ? (
+            <Card title="Publications" icon="journal-text" className="h-100" actions={<Link to={`/analysis/${latest.id}?tab=publications`} className="small">Details</Link>}>
+              <ProgressBar label="Journal papers indexed (SCI/Scopus/UGC-CARE)" value={ac.counts.journals ? Math.round((100 * ac.counts.journals_indexed) / ac.counts.journals) : 0} right={`${ac.counts.journals_indexed} / ${ac.counts.journals}`} />
+              <div className="row text-center small mt-3">
+                {[['Journals', ac.counts.journals], ['Conferences', ac.counts.conferences], ['Books', ac.counts.books], ['Patents', ac.counts.patents]].map(([l, v]) => (
+                  <div className="col" key={l}><div className="fw-bold fs-4">{v}</div><div className="text-muted">{l}</div></div>
+                ))}
+              </div>
+              <div className="small mt-3">Teaching experience: <b>{ac.profile.teaching_years} years</b> · Ph.D.: <b>{ac.profile.phd_status || 'not found'}</b></div>
+            </Card>
+          ) : (
           <Card title="Skill Gap - Top Roles" icon="bar-chart-steps" className="h-100" actions={<Link to={`/analysis/${latest.id}?tab=gap`} className="small">Details</Link>}>
             <RoleGapsChart gaps={latest.role_gaps} />
             {gap && (
@@ -91,6 +113,7 @@ export default function Dashboard() {
               </div>
             )}
           </Card>
+          )}
         </div>
       </div>
 

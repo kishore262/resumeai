@@ -2,6 +2,7 @@
 from datetime import datetime, timezone
 
 from . import nlp_models
+from .academic import analyze_academic, is_academic_profile
 from .learning import build_learning_plan
 from .recommender import score_roles, skill_gap
 from .resume_parser import parse_resume
@@ -40,6 +41,30 @@ def analyze_resume(db, user: dict, resume: dict) -> dict:
     extractor = get_extractor(db)
     skills = extractor.extract(text, sections)
     skill_names = [s["name"] for s in skills["all"]]
+    engine = {"similarity": nlp_models.active_engine(), "ner": "spacy" if nlp_models.get_spacy() is not None else "rules"}
+
+    # Teaching / faculty resumes are evaluated on academic criteria (publications, Ph.D.,
+    # teaching experience, cadre eligibility) instead of industry job roles.
+    if is_academic_profile(text, sections, parsed):
+        academic = analyze_academic(text, sections, parsed)
+        return {
+            "user_id": user["_id"],
+            "resume_id": resume["_id"],
+            "resume_filename": resume["filename"],
+            "profile_type": "academic",
+            "candidate": parsed,
+            "skills": skills,
+            "academic": academic,
+            "recommendations": academic["cadres"],
+            "all_role_scores": [{"title": c["title"], "slug": c["slug"], "match_percentage": c["match_percentage"]} for c in academic["cadres"]],
+            "target_role": None,
+            "skill_gap": None,
+            "role_gaps": [],
+            "learning_plan": academic["roadmap"],
+            "score": academic["score"],
+            "engine": engine,
+            "created_at": datetime.now(timezone.utc),
+        }
 
     roles = list(db.job_roles.find({"active": {"$ne": False}}))
     recommendations = score_roles(text, skill_names, roles, top_n=len(roles))
@@ -61,6 +86,7 @@ def analyze_resume(db, user: dict, resume: dict) -> dict:
         "user_id": user["_id"],
         "resume_id": resume["_id"],
         "resume_filename": resume["filename"],
+        "profile_type": "industry",
         "candidate": parsed,
         "skills": skills,
         "recommendations": top,
@@ -70,9 +96,6 @@ def analyze_resume(db, user: dict, resume: dict) -> dict:
         "role_gaps": other_gaps,
         "learning_plan": plan,
         "score": score,
-        "engine": {
-            "similarity": nlp_models.active_engine(),
-            "ner": "spacy" if nlp_models.get_spacy() is not None else "rules",
-        },
+        "engine": engine,
         "created_at": datetime.now(timezone.utc),
     }

@@ -19,7 +19,27 @@ SECTION_HEADINGS = {
     "skills": ["skills", "technical skills", "key skills", "skill set", "core competencies", "technologies", "technical proficiency", "tools and technologies", "skills & tools", "soft skills"],
     "projects": ["projects", "academic projects", "personal projects", "key projects", "project work", "major projects"],
     "internships": ["internships", "internship", "internship experience", "industrial training", "training"],
-    "experience": ["experience", "work experience", "professional experience", "employment history", "work history", "employment"],
+    "experience": ["experience", "work experience", "professional experience", "employment history", "work history", "employment",
+                   "teaching experience", "academic experience", "teaching & research experience", "teaching and research experience",
+                   "industry experience", "professional and teaching experience"],
+    # --- Faculty / academic resumes ---
+    "publications": ["publications", "journal publications", "research publications", "papers published", "list of publications",
+                     "publications in journals", "international journals", "national journals", "journal papers", "research papers",
+                     "papers published in journals", "publication details"],
+    "conferences": ["conference publications", "conferences", "papers presented", "conference papers", "papers presented in conferences",
+                    "international conferences", "national conferences"],
+    "patents": ["patents", "patents filed", "patents published", "ipr", "intellectual property"],
+    "books": ["books", "books published", "book chapters", "books and book chapters"],
+    "fdp": ["fdp", "fdps attended", "faculty development programmes", "faculty development programs", "workshops attended",
+            "workshops", "seminars attended", "workshops and seminars", "workshops fdps attended", "fdps workshops attended",
+            "workshops fdps", "fdps workshops", "fdp sttp attended", "fdps sttps attended", "workshops & fdps attended",
+            "trainings attended", "sttp", "sttps attended", "programmes attended", "fdp workshops seminars attended"],
+    "research_projects": ["research projects", "funded projects", "sponsored projects", "research grants", "consultancy", "research and consultancy"],
+    "phd_guidance": ["phd guidance", "research guidance", "ph.d guidance", "ph.d. guidance", "research scholars"],
+    "memberships": ["memberships", "professional memberships", "professional bodies", "membership in professional bodies", "professional affiliations"],
+    "subjects_taught": ["subjects taught", "subjects handled", "courses taught", "courses handled", "teaching interests", "subjects"],
+    "research_interests": ["research interests", "areas of interest", "research areas", "area of specialization", "specialization"],
+    "administration": ["administrative responsibilities", "administrative experience", "administrative roles", "responsibilities held"],
     "certifications": ["certifications", "certification", "certificates", "courses", "courses & certifications", "certifications & courses", "licenses & certifications", "online courses"],
     "achievements": ["achievements", "awards", "honors", "accomplishments", "awards & achievements", "extracurricular activities", "extra-curricular activities", "activities", "positions of responsibility", "leadership"],
     "languages": ["languages", "languages known"],
@@ -29,7 +49,12 @@ _HEADING_LOOKUP = {v: k for k, vs in SECTION_HEADINGS.items() for v in vs}
 
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PHONE_RE = re.compile(r"(?:\+?\d{1,3}[\s-]?)?(?:\(?\d{2,5}\)?[\s-]?)?\d{3,5}[\s-]?\d{4,5}")
-URL_RE = re.compile(r"(?:https?://)?(?:www\.)?(linkedin\.com/in/[\w-]+|github\.com/[\w-]+|[\w-]+\.github\.io|leetcode\.com/[\w/-]+)", re.I)
+URL_RE = re.compile(
+    r"(?:https?://)?(?:www\.)?(linkedin\.com/in/[\w-]+|github\.com/[\w-]+|[\w-]+\.github\.io|leetcode\.com/[\w/-]+"
+    r"|orcid\.org/\d{4}-\d{4}-\d{4}-\d{3}[\dX]|scholar\.google\.[a-z.]+/citations\?user=[\w-]+|researchgate\.net/profile/[\w-]+"
+    r"|scopus\.com/authid/detail\.uri\?authorId=\d+|vidwan\.inflibnet\.ac\.in/profile/\d+)",
+    re.I,
+)
 YEAR_RE = re.compile(r"\b(19[89]\d|20[0-4]\d)\b")
 BULLET_RE = re.compile(r"^\s*[•●▪◦‣\-–*►➢✓]\s*")
 DATE_RANGE_RE = re.compile(

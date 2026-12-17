@@ -344,3 +344,44 @@ def test_live_jobs_fresher_filter(client, student, uploaded, monkeypatch):
         assert "what_exclude" not in calls[-1] and r.json["query"]["fresher"] is False
     finally:
         cfg.update(ADZUNA_APP_ID="", ADZUNA_APP_KEY="")
+
+
+# ----------------------------------------------------------------------
+# Faculty (teaching) resumes use the academic evaluation track
+# ----------------------------------------------------------------------
+def test_faculty_resume_academic_track(client):
+    r = client.post("/api/auth/register", json={"name": "Faculty Tester", "email": "faculty.tester@example.test", "password": "Passw0rd!"})
+    token = r.json["token"]
+    data = (SAMPLES / "lakshmi_rao_ece_faculty.pdf").read_bytes()
+    r = client.post("/api/resumes", data={"file": (io.BytesIO(data), "lakshmi.pdf")}, headers=auth(token), content_type="multipart/form-data")
+    assert r.status_code == 201, r.json
+    a = r.json["analysis"]
+    assert a["profile_type"] == "academic"
+    ac = a["academic"]
+    assert ac["branch"]["code"] == "ECE"
+    assert ac["profile"]["phd_status"] == "pursuing" and ac["profile"]["has_pg"]
+    assert ac["counts"]["journals"] == 5 and ac["counts"]["journals_indexed"] == 4 and ac["counts"]["conferences"] == 3
+    assert len(ac["profile"]["fdps"]) == 4 and ac["profile"]["memberships"] == ["IEEE", "ISTE"]
+    cadres = {c["cadre"]: c for c in ac["cadres"]}
+    assert cadres["Assistant Professor"]["eligible"] and not cadres["Associate Professor"]["eligible"]
+    assert any("Ph.D." in m["name"] for m in cadres["Associate Professor"]["missing_skills"])
+    assert a["learning_plan"]["target_role"] == "Associate Professor"
+    assert [b["category"] for b in a["score"]["breakdown"]] == ["qualifications", "publications", "teaching", "research", "development", "profile"]
+    # the dashboard keeps working for faculty analyses
+    assert client.get("/api/dashboard", headers=auth(token)).status_code == 200
+
+
+def test_senior_faculty_meets_professor_norms(client):
+    r = client.post("/api/auth/register", json={"name": "Senior Faculty", "email": "senior.faculty@example.test", "password": "Passw0rd!"})
+    token = r.json["token"]
+    data = (SAMPLES / "suresh_kumar_cse_faculty.docx").read_bytes()
+    r = client.post("/api/resumes", data={"file": (io.BytesIO(data), "suresh.docx")}, headers=auth(token), content_type="multipart/form-data")
+    ac = r.json["analysis"]["academic"]
+    assert ac["branch"]["code"] == "CSE"
+    assert ac["profile"]["phd_status"] == "completed" and ac["profile"]["phd_guided"] == 2
+    assert ac["counts"]["patents"] == 1 and ac["counts"]["journals_indexed"] == 8
+    assert all(c["eligible"] for c in ac["cadres"])
+
+
+def test_student_resume_stays_industry_track(uploaded):
+    assert uploaded["analysis"]["profile_type"] == "industry"

@@ -35,6 +35,8 @@ SAMPLE_USERS = [
      "profile": {"college": "Riverside College of Engineering", "degree": "B.E.", "branch": "Information Technology", "graduation_year": "2025", "location": "Bengaluru"}},
     {"name": "Rahul Verma", "email": "rahul.verma@student.test", "role": "student", "resume": "rahul_verma_java_backend.pdf",
      "profile": {"college": "Lakeview University", "degree": "MCA", "graduation_year": "2025", "target_role": "java-developer", "location": "Hyderabad"}},
+    {"name": "Lakshmi Rao", "email": "lakshmi.rao@faculty.test", "role": "student", "resume": "lakshmi_rao_ece_faculty.pdf",
+     "profile": {"college": "Sunrise Institute of Technology", "degree": "M.Tech", "branch": "ECE", "location": "Hyderabad"}},
     {"name": "Sneha Iyer", "email": "sneha.iyer@student.test", "role": "student", "profile": {"college": "Sunrise Institute of Technology", "degree": "B.Tech", "graduation_year": "2026"}},
 ]
 

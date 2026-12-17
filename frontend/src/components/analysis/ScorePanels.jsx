@@ -17,7 +17,12 @@ export function ScoreRing({ score, grade, size = 180 }) {
   );
 }
 
-const LABELS = { skills: 'Skills', education: 'Education', projects: 'Projects', experience: 'Internships & Experience', certifications: 'Certifications', structure: 'Resume Structure' };
+const LABELS = {
+  skills: 'Skills', education: 'Education', projects: 'Projects', experience: 'Internships & Experience', certifications: 'Certifications', structure: 'Resume Structure',
+  // Faculty (academic) resume categories
+  qualifications: 'Qualifications (Ph.D., M.Tech, NET/SET)', publications: 'Journal & Conference Publications', teaching: 'Teaching Experience',
+  research: 'Patents, Projects & Ph.D. Guidance', development: 'FDPs, NPTEL & Memberships', profile: 'Academic Profile & IDs',
+};
 
 export function ScoreBreakdown({ score }) {
   return (
@@ -70,9 +75,9 @@ export function ScoreTab({ score }) {
         <Card title="Overall Resume Score" icon="award" className="h-100">
           <ScoreRing score={score.total} grade={score.grade} />
           <div className="row text-center mt-3 small">
-            <div className="col"><div className="fw-bold fs-5">{score.stats.word_count}</div><div className="text-muted">Words</div></div>
-            <div className="col"><div className="fw-bold fs-5">{score.stats.action_verbs}</div><div className="text-muted">Action verbs</div></div>
-            <div className="col"><div className="fw-bold fs-5">{score.stats.quantified_achievements}</div><div className="text-muted">Metrics</div></div>
+            {(score.stats_display || [['Words', score.stats.word_count], ['Action verbs', score.stats.action_verbs], ['Metrics', score.stats.quantified_achievements]]).map(([label, value]) => (
+              <div className="col" key={label}><div className="fw-bold fs-5">{value}</div><div className="text-muted">{label}</div></div>
+            ))}
           </div>
         </Card>
       </div>

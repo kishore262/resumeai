@@ -1,0 +1,60 @@
+{
+  "_note": "Eligibility thresholds for engineering-college faculty cadres. Defaults follow the structure of AICTE's Pay Scales, Service Conditions and Qualifications for Teachers (2019) regulations; verify against the latest AICTE/UGC notification and your institution's rules, then edit these values. 'journals_indexed' counts papers in SCI/SCIE, Scopus, Web of Science or UGC-CARE listed journals.",
+  "cadres": [
+    {
+      "slug": "assistant-professor",
+      "title": "Assistant Professor",
+      "requirements": {"pg_degree": true, "phd": false, "teaching_years": 0, "journals_total": 0, "journals_indexed": 0, "phd_guided": 0},
+      "notes": "First class Master's degree (M.Tech/M.E.) in the relevant branch. NET/SET/GATE strengthens the application."
+    },
+    {
+      "slug": "associate-professor",
+      "title": "Associate Professor",
+      "requirements": {"pg_degree": true, "phd": true, "teaching_years": 8, "journals_total": 6, "journals_indexed": 6, "phd_guided": 0},
+      "notes": "Ph.D. in the relevant field, 8+ years of teaching/research/industry experience and at least 6 research papers in peer-reviewed / UGC-CARE listed journals."
+    },
+    {
+      "slug": "professor",
+      "title": "Professor",
+      "requirements": {"pg_degree": true, "phd": true, "teaching_years": 10, "journals_total": 10, "journals_indexed": 6, "phd_guided": 2},
+      "notes": "Ph.D., 10+ years of experience, a sustained publication record (at least 6 papers in indexed journals) and successful Ph.D. guidance."
+    }
+  ],
+  "branches": [
+    {"code": "CSE", "name": "Computer Science & Engineering", "patterns": ["computer science", "\\bCSE\\b", "\\bC\\.S\\.E\\b", "computer engineering"]},
+    {"code": "AIML", "name": "AI & Machine Learning / AI & Data Science", "patterns": ["artificial intelligence (?:and|&) (?:machine learning|data science)", "\\bAI ?& ?ML\\b", "\\bAIML\\b", "\\bAI ?& ?DS\\b", "\\bAIDS\\b"]},
+    {"code": "IT", "name": "Information Technology", "patterns": ["information technology", "\\bB\\.?Tech\\.? \\(?IT\\)?"]},
+    {"code": "ECE", "name": "Electronics & Communication Engineering", "patterns": ["electronics (?:and|&) communication", "\\bECE\\b", "\\bE\\.C\\.E\\b", "VLSI", "embedded systems", "signal processing"]},
+    {"code": "EEE", "name": "Electrical & Electronics Engineering", "patterns": ["electrical (?:and|&) electronics", "\\bEEE\\b", "electrical engineering", "power systems", "power electronics"]},
+    {"code": "EIE", "name": "Electronics & Instrumentation Engineering", "patterns": ["electronics (?:and|&) instrumentation", "\\bEIE\\b", "instrumentation engineering"]},
+    {"code": "MECH", "name": "Mechanical Engineering", "patterns": ["mechanical engineering", "\\bMECH\\b", "thermal engineering", "manufacturing", "machine design", "CAD/CAM"]},
+    {"code": "CIVIL", "name": "Civil Engineering", "patterns": ["civil engineering", "\\bCIVIL\\b", "structural engineering", "geotechnical", "transportation engineering", "environmental engineering"]},
+    {"code": "CHEM", "name": "Chemical Engineering", "patterns": ["chemical engineering", "process engineering"]},
+    {"code": "AERO", "name": "Aeronautical Engineering", "patterns": ["aeronautical", "aerospace"]},
+    {"code": "BIOTECH", "name": "Biotechnology", "patterns": ["biotechnology", "bio-technology"]},
+    {"code": "MBA", "name": "Management Studies", "patterns": ["\\bMBA\\b", "management studies", "business administration"]},
+    {"code": "S&H", "name": "Sciences & Humanities", "patterns": ["\\bM\\.?Sc\\b", "mathematics", "physics", "chemistry", "english", "humanities"]}
+  ],
+  "resources": {
+    "journals": [
+      {"title": "UGC-CARE list of journals", "provider": "UGC", "url": "https://ugccare.unipune.ac.in/", "type": "Documentation", "level": "All", "free": true},
+      {"title": "Scopus source list (check journal indexing)", "provider": "Elsevier", "url": "https://www.scopus.com/sources", "type": "Documentation", "level": "All", "free": true},
+      {"title": "Master Journal List (Web of Science / SCIE)", "provider": "Clarivate", "url": "https://mjl.clarivate.com/", "type": "Documentation", "level": "All", "free": true}
+    ],
+    "profiles": [
+      {"title": "Create an ORCID iD", "provider": "ORCID", "url": "https://orcid.org/register", "type": "Tutorial", "level": "All", "free": true},
+      {"title": "Google Scholar profile", "provider": "Google", "url": "https://scholar.google.com/citations", "type": "Tutorial", "level": "All", "free": true},
+      {"title": "Vidwan expert database", "provider": "INFLIBNET", "url": "https://vidwan.inflibnet.ac.in/", "type": "Tutorial", "level": "All", "free": true}
+    ],
+    "development": [
+      {"title": "NPTEL online certification courses", "provider": "NPTEL (IITs/IISc)", "url": "https://nptel.ac.in/", "type": "Course", "level": "All", "free": true},
+      {"title": "AICTE ATAL Academy FDPs", "provider": "AICTE", "url": "https://atalacademy.aicte-india.org/", "type": "Course", "level": "All", "free": true},
+      {"title": "SWAYAM courses", "provider": "Government of India", "url": "https://swayam.gov.in/", "type": "Course", "level": "All", "free": true}
+    ],
+    "research": [
+      {"title": "Shodhganga (Indian Ph.D. theses)", "provider": "INFLIBNET", "url": "https://shodhganga.inflibnet.ac.in/", "type": "Documentation", "level": "All", "free": true},
+      {"title": "Indian Patent Office (search & e-filing)", "provider": "Government of India", "url": "https://ipindia.gov.in/", "type": "Documentation", "level": "All", "free": true},
+      {"title": "ANRF (formerly SERB) research funding schemes", "provider": "Government of India", "url": "https://anrfonline.in/", "type": "Documentation", "level": "All", "free": true}
+    ]
+  }
+}
