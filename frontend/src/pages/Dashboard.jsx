@@ -48,7 +48,7 @@ export default function Dashboard() {
         <div className="col-6 col-xl-3"><StatCard icon="award" tone="green" label="Latest resume score" value={stats.latest_score} hint={`Best: ${stats.best_score}`} /></div>
         {faculty ? (
           <>
-            <div className="col-6 col-xl-3"><StatCard icon="journal-text" tone="violet" label="Journal papers" value={ac.counts.journals} hint={`${ac.counts.journals_indexed} indexed`} /></div>
+            <div className="col-6 col-xl-3"><StatCard icon="journal-text" tone="violet" label="Journal papers" value={ac.counts.journals} hint={`${ac.counts.journals_sci ?? 0} SCI/WoS · ${ac.counts.journals_indexed} indexed${ac.research_tier ? ` · ${ac.research_tier.level}` : ''}`} /></div>
             <div className="col-6 col-xl-3"><StatCard icon="award" tone="amber" label="Eligible cadre" value={ac.roadmap.current_cadre || 'None yet'} hint={ac.branch?.name} /></div>
           </>
         ) : (

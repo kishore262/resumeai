@@ -15,6 +15,7 @@ The result also shows eligibility for Assistant Professor, Associate Professor a
 using the thresholds in app/data/academic_norms.json, and a roadmap to the next cadre.
 """
 import json
+import math
 import re
 from pathlib import Path
 
@@ -222,13 +223,92 @@ def extract_profile(text: str, sections: dict, parsed: dict) -> dict:
 WEIGHTS = {"qualifications": 25, "publications": 30, "teaching": 15, "research": 10, "development": 10, "profile": 10}
 
 
-def _counts(pubs: list[dict]) -> dict:
+# Points per journal paper by its best indexing; conference / book points per item.
+# SCI/SCIE and Web of Science papers count most, then Scopus, then UGC-CARE, then other journals.
+PAPER_POINTS = {"sci": 5, "scopus": 4, "ugc": 3, "other": 2}
+CONF_POINTS, BOOK_POINTS = 1, 1.5
+PUB_SCALE = 45  # publications score = 30 * (1 - e^(-points / PUB_SCALE)): more papers keep adding, with diminishing returns
+
+# "Published 50 papers in SCI journals", "35+ Scopus indexed publications", "60 journal papers" ...
+CLAIM_INDEXED_RE = re.compile(
+    r"(\d{1,3})\s*\+?\s*(?:research\s+)?(?:papers?|publications?|articles?)?\s*(?:published\s+)?(?:in\s+)?(?:reputed\s+|international\s+)?"
+    r"(SCIE?|Web\s+of\s+Science|WoS|Scopus|UGC[- ]?CARE)[\s-]*(?:indexed\s+|listed\s+)?(?:journals?|papers?|publications?|articles?)",
+    re.I,
+)
+CLAIM_TOTAL_RE = re.compile(
+    r"(\d{1,3})\s*\+?\s*(?:research\s+)?(?:papers?|publications?|articles?)\s+(?:published\s+)?in\s+(?:reputed\s+|peer[- ]reviewed\s+)?"
+    r"(?:international\s+|national\s+)?(?:and\s+national\s+)?journals?"
+    r"|(\d{1,3})\s*\+?\s*(?:international\s+|national\s+|peer[- ]reviewed\s+|reputed\s+)?journal\s+(?:papers?|publications?|articles?)",
+    re.I,
+)
+
+
+def _index_class(p: dict) -> str:
+    idx = p["indexing"]
+    if "SCI/SCIE" in idx or "Web of Science" in idx:
+        return "sci"
+    if "Scopus" in idx:
+        return "scopus"
+    if "UGC-CARE" in idx:
+        return "ugc"
+    return "other"
+
+
+def extract_claims(text: str) -> dict:
+    """Paper totals a resume states in words (largest number for each kind)."""
+    claims = {"sci": 0, "scopus": 0, "ugc": 0, "journals": 0}
+    for n, kind in CLAIM_INDEXED_RE.findall(text):
+        k = kind.lower()
+        key = "scopus" if "scopus" in k else "ugc" if "ugc" in k else "sci"
+        claims[key] = max(claims[key], int(n))
+    for a, b in CLAIM_TOTAL_RE.findall(text):
+        claims["journals"] = max(claims["journals"], int(a or b))
+    return claims
+
+
+def research_tier(counts: dict) -> dict:
+    sci, idx, j = counts["journals_sci"], counts["journals_indexed"], counts["journals"]
+    if sci >= 20 or idx >= 30:
+        return {"level": "Outstanding", "description": "An exceptional, sustained publication record in indexed journals."}
+    if sci >= 8 or idx >= 15:
+        return {"level": "Strong", "description": "A strong record of indexed journal publications."}
+    if idx >= 5:
+        return {"level": "Active", "description": "An active researcher with several indexed journal papers."}
+    if j:
+        return {"level": "Emerging", "description": "Early-stage publication record; focus on indexed journals."}
+    return {"level": "Not yet started", "description": "No journal papers found yet."}
+
+
+def _counts(pubs: list[dict], claims: dict | None = None) -> dict:
     j = [p for p in pubs if p["type"] == "journal"]
+    classes = [_index_class(p) for p in j]
+    listed = {"sci": classes.count("sci"), "scopus": classes.count("scopus"), "ugc": classes.count("ugc"), "other": classes.count("other")}
+    points = sum(PAPER_POINTS[c] for c in classes)
+    stated = None
+    claims = claims or {}
+    # If the resume states more indexed papers than it lists, count the unlisted ones as well.
+    extra = {k: max(0, claims.get(k, 0) - listed[k]) for k in ("sci", "scopus", "ugc")}
+    extra_other = max(0, claims.get("journals", 0) - len(j) - sum(extra.values()))
+    if any(extra.values()) or extra_other:
+        stated = {"sci": claims.get("sci", 0), "scopus": claims.get("scopus", 0), "ugc": claims.get("ugc", 0),
+                  "journals": claims.get("journals", 0), "listed_journals": len(j)}
+        points += sum(PAPER_POINTS[k] * v for k, v in extra.items()) + PAPER_POINTS["other"] * extra_other
+    sci_total = listed["sci"] + extra["sci"]
+    indexed_total = sum(1 for c in classes if c != "other") + sum(extra.values())
+    journals_total = len(j) + sum(extra.values()) + extra_other
+    conferences = sum(1 for p in pubs if p["type"] == "conference")
+    books = sum(1 for p in pubs if p["type"] == "book")
+    points += conferences * CONF_POINTS + books * BOOK_POINTS
     return {
-        "journals": len(j),
-        "journals_indexed": sum(1 for p in j if p["indexed"]),
-        "conferences": sum(1 for p in pubs if p["type"] == "conference"),
-        "books": sum(1 for p in pubs if p["type"] == "book"),
+        "journals": journals_total,
+        "journals_indexed": indexed_total,
+        "journals_sci": sci_total,
+        "journals_by_class": {"SCI/SCIE/WoS": sci_total, "Scopus": listed["scopus"] + extra["scopus"],
+                              "UGC-CARE": listed["ugc"] + extra["ugc"], "Not indexed": listed["other"] + extra_other},
+        "stated": stated,
+        "publication_points": round(points, 1),
+        "conferences": conferences,
+        "books": books,
         "patents": sum(1 for p in pubs if p["type"] == "patent"),
         "by_index": {k: sum(1 for p in j if k in p["indexing"]) for k in INDEX_PATTERNS},
         "by_year": {str(y): sum(1 for p in pubs if p["year"] == y and p["type"] in ("journal", "conference"))
@@ -243,8 +323,7 @@ def score_academic(parsed: dict, prof: dict, counts: dict) -> dict:
     q += 3 if prof["exams"] else 0
     b["qualifications"] = min(25, q)
 
-    p = counts["journals_indexed"] * 4 + (counts["journals"] - counts["journals_indexed"]) * 2.5 + counts["conferences"] * 1 + counts["books"] * 1.5
-    b["publications"] = min(30, p)
+    b["publications"] = 30 * (1 - math.exp(-counts["publication_points"] / PUB_SCALE))
     b["teaching"] = min(15, prof["teaching_years"] * 1.5)
     r = counts["patents"] * 2.5 + len(prof["research_projects"]) * 3 + prof["phd_guided"] * 3 + prof["phd_guiding"] * 1
     b["research"] = min(10, r)
@@ -270,6 +349,8 @@ def score_academic(parsed: dict, prof: dict, counts: dict) -> dict:
         suggestions.append(("Publications", "high", "No journal papers were detected. Add a 'Journal Publications' section listing each paper in citation format: authors, title, journal, volume/issue, pages, year, DOI."))
     elif counts["journals_indexed"] < counts["journals"]:
         suggestions.append(("Publications", "high", f"Only {counts['journals_indexed']} of {counts['journals']} journal papers show their indexing. Mark each as SCI/SCIE, Scopus, Web of Science or UGC-CARE; colleges and AICTE count indexed papers."))
+    if counts["stated"] and counts["stated"]["listed_journals"] < counts["journals"]:
+        suggestions.append(("Publications", "medium", f"You state {counts['journals']} journal papers but list {counts['stated']['listed_journals']}. Add a full numbered list (authors, title, journal, volume, year, DOI, indexing) so committees can verify every paper."))
     if counts["journals"] and counts["journals_indexed"] < 6:
         suggestions.append(("Publications", "medium", "Target Scopus / UGC-CARE indexed journals in your branch; check a journal on the UGC-CARE list or Scopus sources before submitting."))
     if prof["teaching_years"] == 0:
@@ -300,7 +381,8 @@ def score_academic(parsed: dict, prof: dict, counts: dict) -> dict:
         "stats": {"word_count": parsed.get("word_count", 0)},
         "stats_display": [
             ["Journal papers", counts["journals"]],
-            ["Indexed journals", counts["journals_indexed"]],
+            ["SCI / WoS", counts["journals_sci"]],
+            ["Indexed (all)", counts["journals_indexed"]],
             ["Teaching years", prof["teaching_years"]],
         ],
     }
@@ -414,13 +496,14 @@ def analyze_academic(text: str, sections: dict, parsed: dict) -> dict:
     branch = detect_branch(text, parsed)
     pubs = extract_publications(sections, text)
     prof = extract_profile(text, sections, parsed)
-    counts = _counts(pubs)
+    counts = _counts(pubs, extract_claims(text))
     cadres = cadre_eligibility(prof, counts, branch)
     return {
         "branch": branch,
         "profile": prof,
         "publications": pubs,
         "counts": counts,
+        "research_tier": research_tier(counts),
         "cadres": cadres,
         "score": score_academic(parsed, prof, counts),
         "roadmap": build_academic_roadmap(prof, counts, cadres),

@@ -5,6 +5,13 @@ import { Card, ProgressBar, SkillBadge, StatCard, scoreColor } from '../ui';
 const TYPE_LABEL = { journal: 'Journal', conference: 'Conference', book: 'Book / chapter', patent: 'Patent' };
 const TYPE_COLOR = { journal: '#4f46e5', conference: '#0ea5e9', book: '#f59e0b', patent: '#10b981' };
 
+const TIER_STYLE = { Outstanding: 'success', Strong: 'primary', Active: 'info', Emerging: 'warning', 'Not yet started': 'secondary' };
+
+export function TierBadge({ tier }) {
+  if (!tier) return null;
+  return <span className={`badge text-bg-${TIER_STYLE[tier.level] || 'secondary'}`} title={tier.description}><i className="bi bi-stars me-1" />{tier.level} researcher</span>;
+}
+
 function List({ items, empty }) {
   if (!items?.length) return <p className="small text-muted mb-0">{empty}</p>;
   return <ul className="small ps-3 mb-0">{items.map((x, i) => <li key={i} className="mb-1">{x}</li>)}</ul>;
@@ -21,7 +28,16 @@ export function FacultyOverview({ analysis }) {
       <div className="col-6 col-xl-3"><StatCard icon="building" label="Department / branch" value={ac.branch?.code || '-'} hint={ac.branch?.name} /></div>
       <div className="col-6 col-xl-3"><StatCard icon="mortarboard" tone="violet" label="Ph.D." value={p.phd_status ? p.phd_status[0].toUpperCase() + p.phd_status.slice(1) : 'Not found'} hint={p.has_pg ? "Master's degree: yes" : "Master's degree: not found"} /></div>
       <div className="col-6 col-xl-3"><StatCard icon="person-workspace" tone="green" label="Teaching experience" value={`${p.teaching_years} yrs`} hint={p.industry_years ? `+ ${p.industry_years} yrs industry` : undefined} /></div>
-      <div className="col-6 col-xl-3"><StatCard icon="journal-text" tone="amber" label="Journal papers" value={ac.counts.journals} hint={`${ac.counts.journals_indexed} indexed (SCI/Scopus/UGC-CARE)`} /></div>
+      <div className="col-6 col-xl-3"><StatCard icon="journal-text" tone="amber" label="Journal papers" value={ac.counts.journals} hint={`${ac.counts.journals_sci} SCI/WoS · ${ac.counts.journals_indexed} indexed in total`} /></div>
+      {ac.research_tier && (
+        <div className="col-12">
+          <div className="card-x"><div className="card-x-body py-2 d-flex flex-wrap align-items-center gap-2">
+            <TierBadge tier={ac.research_tier} />
+            <span className="small">{ac.research_tier.description}</span>
+            {ac.counts.stated && <span className="small text-muted">(includes totals stated in the resume: {ac.counts.stated.listed_journals} papers are listed individually)</span>}
+          </div></div>
+        </div>
+      )}
 
       <div className="col-lg-4">
         <Card title="Candidate" icon="person-vcard" className="mb-3">
@@ -100,9 +116,10 @@ export function PublicationsPanel({ academic }) {
     labels: types.map((t) => TYPE_LABEL[t]),
     datasets: [{ data: [counts.journals, counts.conferences, counts.books, counts.patents], backgroundColor: types.map((t) => TYPE_COLOR[t]), borderWidth: 0 }],
   };
+  const cls = counts.journals_by_class || counts.by_index;
   const idx = {
-    labels: Object.keys(counts.by_index),
-    datasets: [{ label: 'Journal papers', data: Object.values(counts.by_index), backgroundColor: '#4f46e5', borderRadius: 6 }],
+    labels: Object.keys(cls),
+    datasets: [{ label: 'Journal papers', data: Object.values(cls), backgroundColor: ['#10b981', '#4f46e5', '#0ea5e9', '#cbd5e1'], borderRadius: 6 }],
   };
   const years = {
     labels: Object.keys(counts.by_year),
@@ -118,9 +135,10 @@ export function PublicationsPanel({ academic }) {
         </Card>
       </div>
       <div className="col-lg-4">
-        <Card title="Journal indexing" icon="patch-check" className="h-100">
+        <Card title="Journal papers by indexing" icon="patch-check" className="h-100" actions={<TierBadge tier={academic.research_tier} />}>
           <div className="chart-box sm"><Bar data={idx} options={barOpts} /></div>
-          <p className="small-muted mt-2 mb-0">A paper can be in more than one index. Colleges and AICTE give most weight to SCI/SCIE, Scopus, Web of Science and UGC-CARE journals.</p>
+          <p className="small-muted mt-2 mb-0">Each paper is counted once, by its highest index. Scoring weight per paper: SCI/SCIE/WoS 5, Scopus 4, UGC-CARE 3, other journals 2.</p>
+          {counts.stated && <p className="small text-warning-emphasis mt-1 mb-0"><i className="bi bi-info-circle me-1" />Includes totals stated in the resume ({counts.stated.listed_journals} papers listed individually).</p>}
         </Card>
       </div>
       <div className="col-lg-4">

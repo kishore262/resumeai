@@ -385,3 +385,47 @@ def test_senior_faculty_meets_professor_norms(client):
 
 def test_student_resume_stays_industry_track(uploaded):
     assert uploaded["analysis"]["profile_type"] == "industry"
+
+
+def _faculty_analysis(text):
+    from app.services.academic import analyze_academic
+    from app.services.resume_parser import parse_resume
+
+    parsed = parse_resume(text)
+    sections = parsed.pop("_sections")
+    return analyze_academic(text, sections, parsed)
+
+
+def _faculty_text(n_sci, summary=""):
+    papers = "\n".join(
+        f'{i}. A. Author, "Paper {i} on signal processing", IEEE Transactions on Signal Processing, vol. {i}, 20{10 + i % 15} (SCIE).'
+        for i in range(1, n_sci + 1)
+    )
+    return (
+        "Dr. Meena Iyer\nmeena@faculty.test | +91 90000 55566\n"
+        f"PROFILE SUMMARY\nProfessor of Electronics and Communication Engineering. {summary}\n"
+        "EDUCATION\nPh.D. in Electronics and Communication Engineering, Riverbend University | 2010 (Awarded)\n"
+        "M.Tech in Communication Systems, Riverbend University | 2004\n"
+        "TEACHING EXPERIENCE\nProfessor, Department of ECE, Sunrise Institute of Technology | Jun 2005 - Present\n"
+        f"JOURNAL PUBLICATIONS\n{papers}\n"
+    )
+
+
+def test_publication_score_keeps_growing_with_more_sci_papers():
+    scores = {}
+    for n in (5, 20, 50):
+        a = _faculty_analysis(_faculty_text(n))
+        assert a["counts"]["journals_sci"] == n
+        scores[n] = next(b["score"] for b in a["score"]["breakdown"] if b["category"] == "publications")
+        if n == 50:
+            assert a["research_tier"]["level"] == "Outstanding"
+    assert scores[5] < scores[20] < scores[50] <= 30
+
+
+def test_stated_paper_totals_are_counted():
+    a = _faculty_analysis(_faculty_text(3, "Published 50 SCI indexed journal papers and 70 papers in international journals."))
+    c = a["counts"]
+    assert c["journals_sci"] == 50 and c["journals"] == 70
+    assert c["stated"]["listed_journals"] == 3
+    assert a["research_tier"]["level"] == "Outstanding"
+    assert any("list 3" in s["text"] for s in a["score"]["suggestions"])

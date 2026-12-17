@@ -251,4 +251,9 @@ regulations, so verify them against the latest AICTE/UGC notification and edit a
 score uses academic categories (qualifications 25, publications 30, teaching 15, research 10,
 development 10, profile 10), and the roadmap lists what is needed for the next cadre.
 
+Publications are weighted by index (SCI/SCIE/WoS 5, Scopus 4, UGC-CARE 3, other journals 2,
+conference 1, book 1.5 points) and scored with diminishing returns, so 50 SCI papers score higher than
+20, and 20 higher than 8. A research tier (Emerging / Active / Strong / Outstanding) is shown, and paper
+totals stated in words ("Published 50 SCI journal papers") are counted when the list is shorter.
+
 Sample faculty resumes: `database/sample_resumes/lakshmi_rao_ece_faculty.*` and `suresh_kumar_cse_faculty.*`.
